@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-29",
+  "issue": "No.074",
+  "weekday": "周日",
+  "generated_at": "2026-11-29 08:40 CST",
+  "window": "2026-11-29 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-11-29 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Attention Kmart shoppers – music played over the store PA",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-11-29 的当日条目：Attention Kmart shoppers – music played over the store PA。讨论热度 250 分、69 条评论；出处 attentionshoppers.net。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 250 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "attentionshoppers.net"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Attention Kmart shoppers – music played ",
+              "url": "https://www.attentionshoppers.net/"
+            }
+          ]
+        },
+        {
+          "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-11-29 的当日条目：Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan。讨论热度 92 分、37 条评论；出处 adamgreenough.net。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 92 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "adamgreenough.net"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Elephant in the Server Room: >50% of Wor",
+              "url": "https://adamgreenough.net/blog/wordpress-php-versions/"
+            }
+          ]
+        },
+        {
+          "title": "Lua as a Query Language",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-11-29 的当日条目：Lua as a Query Language。讨论热度 67 分、17 条评论；出处 remy.wang。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 67 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "remy.wang"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Lua as a Query Language",
+              "url": "https://remy.wang/blog/lua-ql.html"
+            }
+          ]
+        },
+        {
+          "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-11-29 的当日条目：Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter。讨论热度 64 分、58 条评论；出处 wsj.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 64 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "wsj.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Aschenbrenner's Situational Awareness Te",
+              "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797"
+            }
+          ]
+        },
+        {
+          "title": "Cryptography Incident Review Group",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-11-29 的当日条目：Cryptography Incident Review Group。讨论热度 63 分、29 条评论；出处 cirg.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 63 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "cirg.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Cryptography Incident Review Group",
+              "url": "https://cirg.org/"
+            }
+          ]
+        },
+        {
+          "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-11-29 的当日条目：Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]。讨论热度 42 分、8 条评论；出处 johngustafson.net。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 42 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "johngustafson.net"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Beating Floating Point at Its Own Game: ",
+              "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

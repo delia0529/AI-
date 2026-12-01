@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-01",
+  "issue": "No.076",
+  "weekday": "周二",
+  "generated_at": "2026-12-01 17:19 CST",
+  "window": "2026-12-01 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-01 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Advent of Code 2026",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-01 的当日条目：Advent of Code 2026。讨论热度 517 分、238 条评论；出处 adventofcode.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 517 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "adventofcode.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Advent of Code 2026",
+              "url": "https://adventofcode.com/2026"
+            }
+          ]
+        },
+        {
+          "title": "Hetzner Inference API",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-01 的当日条目：Hetzner Inference API。讨论热度 449 分、149 条评论；出处 hetzner.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 449 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "hetzner.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Hetzner Inference API",
+              "url": "https://www.hetzner.com/ai/inference-api/"
+            }
+          ]
+        },
+        {
+          "title": "Bob's Company",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-01 的当日条目：Bob's Company。讨论热度 410 分、235 条评论；出处 lucumr.pocoo.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 410 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "lucumr.pocoo.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Bob's Company",
+              "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
+            }
+          ]
+        },
+        {
+          "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-01 的当日条目：Advent of Puzzles – An advent calendar with 25 logic puzzles。讨论热度 342 分、83 条评论；出处 adventofpuzzles.io。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 342 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "adventofpuzzles.io"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Advent of Puzzles – An advent calendar w",
+              "url": "https://adventofpuzzles.io/"
+            }
+          ]
+        },
+        {
+          "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-01 的当日条目：Red heads are linked to a mutation that makes them resistant to anesthesia (2024)。讨论热度 280 分、162 条评论；出处 health.clevelandclinic.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 280 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "health.clevelandclinic.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Red heads are linked to a mutation that ",
+              "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia"
+            }
+          ]
+        },
+        {
+          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-01 的当日条目：Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad。讨论热度 265 分、114 条评论；出处 husseinsaleh.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 265 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "husseinsaleh.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Fake Meta Ads Manager apps passed App St",
+              "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

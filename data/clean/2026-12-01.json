@@ -1,0 +1,2212 @@
+{
+  "date": "2026-12-01",
+  "method": "tfidf-fallback",
+  "threshold": 0.52,
+  "raw_count": 160,
+  "clusters": [
+    {
+      "headline": "elementalsouls/Claude-BugHunter — GitHub Trending",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "summary": "单日新增 1,590 stars",
+      "score": 1670.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "title": "elementalsouls/Claude-BugHunter — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "obra/superpowers — GitHub Trending",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "单日新增 1,020 stars",
+      "score": 1100.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/obra/superpowers",
+          "title": "obra/superpowers — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "cathrynlavery/diagram-design — GitHub Trending",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "summary": "单日新增 893 stars",
+      "score": 973.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "title": "cathrynlavery/diagram-design — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "XiaoYouChR/Ghost-Downloader-3 — GitHub Trending",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "summary": "单日新增 826 stars",
+      "score": 906.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+          "title": "XiaoYouChR/Ghost-Downloader-3 — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "firecrawl/firecrawl — GitHub Trending",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "单日新增 814 stars",
+      "score": 894.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "title": "firecrawl/firecrawl — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "zhouxiaoka/autoclip — GitHub Trending",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "summary": "单日新增 796 stars",
+      "score": 876.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "title": "zhouxiaoka/autoclip — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "summary": "",
+      "score": 857.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://cirg.org/statements/1/",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "mvanhorn/last30days-skill — GitHub Trending",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "summary": "单日新增 754 stars",
+      "score": 834.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "title": "mvanhorn/last30days-skill — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "jingyaogong/minimind — GitHub Trending",
+      "url": "https://github.com/jingyaogong/minimind",
+      "summary": "单日新增 696 stars",
+      "score": 776.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/jingyaogong/minimind",
+          "title": "jingyaogong/minimind — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "summary": "",
+      "score": 712.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+          "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "HKUDS/CLI-Anything — GitHub Trending",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "summary": "单日新增 617 stars",
+      "score": 697.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "title": "HKUDS/CLI-Anything — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "summary": "",
+      "score": 657.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.crowdgpt.net/",
+          "title": "CrowdGPT – A Collaboratively Trained AI"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Philip Emanuel Weidmann has died",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "summary": "",
+      "score": 652.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+          "title": "Philip Emanuel Weidmann has died"
+        },
+        {
+          "name": "hn",
+          "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+          "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal"
+        }
+      ],
+      "duplicate_count": 2
+    },
+    {
+      "headline": "mjmirza/app-store-compliance — GitHub Trending",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "summary": "单日新增 569 stars",
+      "score": 649.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "title": "mjmirza/app-store-compliance — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "summary": "",
+      "score": 606.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://adventofcode.com/2026",
+          "title": "Advent of Code 2026"
+        },
+        {
+          "name": "hn",
+          "url": "https://adventofcode.com/",
+          "title": "Advent of Code 2026"
+        }
+      ],
+      "duplicate_count": 2
+    },
+    {
+      "headline": "toeverything/AFFiNE — GitHub Trending",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "summary": "单日新增 489 stars",
+      "score": 569.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "title": "toeverything/AFFiNE — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "google-labs-code/stitch-skills — GitHub Trending",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "summary": "单日新增 468 stars",
+      "score": 548.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "title": "google-labs-code/stitch-skills — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "summary": "",
+      "score": 539.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "title": "Hetzner Inference API"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "summary": "",
+      "score": 500.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+          "title": "Bob's Company"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A 5090 has more transistors than existed on the planet in 1972",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "summary": "",
+      "score": 474.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+          "title": "A 5090 has more transistors than existed on the planet in 1972"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Writing a paper is no longer a signal",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "summary": "",
+      "score": 449.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+          "title": "Writing a paper is no longer a signal"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "summary": "",
+      "score": 432.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://adventofpuzzles.io/",
+          "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "summary": "",
+      "score": 432.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://usb2shell.com/",
+          "title": "Usb2shell: Root on Linux from a USB Plug-In"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Tracer-Cloud/opensre — GitHub Trending",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "summary": "单日新增 316 stars",
+      "score": 396.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "title": "Tracer-Cloud/opensre — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "summary": "",
+      "score": 393.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]"
+        },
+        {
+          "name": "hn",
+          "url": "https://scottaaronson.blog/?p=10405",
+          "title": "Quantum Quasi-polynomial algorithms for lattice problems"
+        }
+      ],
+      "duplicate_count": 2
+    },
+    {
+      "headline": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "summary": "",
+      "score": 392.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "title": "People must remain in control of the future"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "summary": "",
+      "score": 370.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+          "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "summary": "",
+      "score": 354.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Behringer shuts down its German development center after 37 Years",
+      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "summary": "",
+      "score": 350.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+          "title": "Behringer shuts down its German development center after 37 Years"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "summary": "",
+      "score": 346.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://blog.cloudflare.com/open-clairic/",
+          "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "summary": "",
+      "score": 346.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "summary": "",
+      "score": 334.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://bel.belfortlabs.com/",
+          "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second"
+        },
+        {
+          "name": "hn",
+          "url": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
+          "title": "Homomorphically Encrypted Llama3-8B at 2 tokens/sec"
+        }
+      ],
+      "duplicate_count": 2
+    },
+    {
+      "headline": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "summary": "",
+      "score": 333.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://adam.ci/train/goals-do-not-work/",
+          "title": "Goals don't work. Rely on your values"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "cursor/plugins — GitHub Trending",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "单日新增 231 stars",
+      "score": 311.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/cursor/plugins",
+          "title": "cursor/plugins — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "summary": "",
+      "score": 309.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+          "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "No WiFi on British Airways today: SSL certificate expired",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "summary": "",
+      "score": 308.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+          "title": "No WiFi on British Airways today: SSL certificate expired"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "summary": "",
+      "score": 303.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "title": "Post-quantum cryptography is still safe"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "summary": "",
+      "score": 287.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+          "title": "Squashfs: Fix a lot of AI issues and AI style issues"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "summary": "",
+      "score": 276.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://devicedaw.github.io/",
+          "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "C++ Needs to Catch Up",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "summary": "",
+      "score": 267.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+          "title": "C++ Needs to Catch Up"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "openvinotoolkit/openvino — GitHub Trending",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "summary": "单日新增 165 stars",
+      "score": 245.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "title": "openvinotoolkit/openvino — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "summary": "",
+      "score": 237.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://draftmux.raine.dev/",
+          "title": "Show HN: A GUI for polishing the text your coding agent writes"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Pegasus spyware maker registers as a Canadian lobby",
+      "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+      "summary": "",
+      "score": 237.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+          "title": "Pegasus spyware maker registers as a Canadian lobby"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "summary": "",
+      "score": 236.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://hugo0.com/micromorts",
+          "title": "Micromorts – visualizing your chances of dying doing everyday activities"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Why is the keyboard and telephone numbers in a different order? (2020)",
+      "url": "https://retrocomputing.stackexchange.com/questions/15611",
+      "summary": "",
+      "score": 228.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://retrocomputing.stackexchange.com/questions/15611",
+          "title": "Why is the keyboard and telephone numbers in a different order? (2020)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "nginx/nginx — GitHub Trending",
+      "url": "https://github.com/nginx/nginx",
+      "summary": "单日新增 145 stars",
+      "score": 225.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/nginx/nginx",
+          "title": "nginx/nginx — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "ItaliaCiv",
+      "url": "https://italiaciv.it/",
+      "summary": "",
+      "score": 224.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://italiaciv.it/",
+          "title": "ItaliaCiv"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "summary": "",
+      "score": 212.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.argmin.net/p/cryptopocalypse",
+          "title": "Cryptopocalypse"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+      "url": "https://github.com/maam00/fujikit",
+      "summary": "",
+      "score": 206.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/maam00/fujikit",
+          "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Opus 5.5 is the most condescending model",
+      "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+      "summary": "",
+      "score": 197.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+          "title": "Opus 5.5 is the most condescending model"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Cause of FAA systems failure that grounded flights identified, contractor says",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.l3harris.com&#x2F;newsroom&#x2F;press-release&#x2F;2026&#x2F;11&#x2F;l3harris-updated-statement-related-nov-13-ground-stop\" rel=\"nofollow\">https:&#x2F;&#x2F;www.l3harris.com&#x2F;newsroom&#x2F;press-release&#x2F;2026&#x2F;11&#x2F;l3ha...</a>",
+      "score": 189.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+          "title": "Cause of FAA systems failure that grounded flights identified, contractor says"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "summary": "",
+      "score": 178.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+          "title": "GPT-6 Astra sabotages AI safety efforts"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "How we got RCE in ARTEX",
+      "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+      "summary": "",
+      "score": 178.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://baldur.dk/blog/artex-go-hack-yourself/",
+          "title": "How we got RCE in ARTEX"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "summary": "",
+      "score": 155.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.bagginsend.net/",
+          "title": "Baggins End"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "From one Claude Code session to a team of agents",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "summary": "",
+      "score": 149.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+          "title": "From one Claude Code session to a team of agents"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Why is pop culture dying?",
+      "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+      "summary": "",
+      "score": 146.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+          "title": "Why is pop culture dying?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "summary": "",
+      "score": 145.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+          "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Google CEO promises changes after user's automated account ban goes viral",
+      "url": "https://www.businessinsider.com/google-account-bans-locking-users-out-changes-sundar-pichai-2026-11",
+      "summary": "",
+      "score": 142.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.businessinsider.com/google-account-bans-locking-users-out-changes-sundar-pichai-2026-11",
+          "title": "Google CEO promises changes after user's automated account ban goes viral"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "It seems a Gemini ban might not be limited to just Gemini",
+      "url": "https://flaviocopes.com/google-ai-account-bans/",
+      "summary": "",
+      "score": 141.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://flaviocopes.com/google-ai-account-bans/",
+          "title": "It seems a Gemini ban might not be limited to just Gemini"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Compare AI models side by side in a spreadsheet format",
+      "url": "https://gentable.ai/",
+      "summary": "",
+      "score": 140.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://gentable.ai/",
+          "title": "Compare AI models side by side in a spreadsheet format"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "summary": "",
+      "score": 140.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+          "title": "Anthropic is pausing the release of advanced AI models to improve safety"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+      "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+      "summary": "",
+      "score": 137.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+          "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\""
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Forbes 30 Under 30 Hall Of Shame",
+      "url": "https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/",
+      "summary": "",
+      "score": 133.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/",
+          "title": "Forbes 30 Under 30 Hall Of Shame"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Waymo signs a multiyear deal to use AMD's x86 embedded processors to power its onboard autonomous driving system and process sensor data; AMD rises 7%+ (Nick Turner/Bloomberg)",
+      "url": "https://www.techmeme.com/261201/p33#a261201p33",
+      "summary": "\n Nick Turner / Bloomberg:\nWaymo signs a multiyear deal to use AMD's x86 embedded processors to power its onboard autonomous driving system and process sensor data; AMD rises 7%+&nbsp; &mdash;&nbsp; Robotaxi company Waymo LLC agreed to use Advanced Micro Devices Inc. processors to power its onboard autonomous driving system, helping spur a rally for the chipmaker's shares.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p33#a261201p33",
+          "title": "Waymo signs a multiyear deal to use AMD's x86 embedded processors to power its onboard autonomous driving system and process sensor data; AMD rises 7%+ (Nick Turner/Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Google DeepMind releases CellGemma, an open foundation model to predict cellular responses to therapeutic candidates, built on the Gemma 4 E4B architecture (Sabrina Ortiz/The Deep View)",
+      "url": "https://www.techmeme.com/261201/p32#a261201p32",
+      "summary": "\n Sabrina Ortiz / The Deep View:\nGoogle DeepMind releases CellGemma, an open foundation model to predict cellular responses to therapeutic candidates, built on the Gemma 4 E4B architecture&nbsp; &mdash;&nbsp; Every drug that reaches a patient begins with a question no one can fully answer: how will the cells respond?&nbsp; Google DeepMind believes AI can speed up the process.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p32#a261201p32",
+          "title": "Google DeepMind releases CellGemma, an open foundation model to predict cellular responses to therapeutic candidates, built on the Gemma 4 E4B architecture (Sabrina Ortiz/The Deep View)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Amazon plans to sell $13B in convertible notes due 2030, the first time it has used such financing since the dot-com era, after selling ~$97B in bonds in 2026 (Todd Bishop/GeekWire)",
+      "url": "https://www.techmeme.com/261201/p31#a261201p31",
+      "summary": "\n Todd Bishop / GeekWire:\nAmazon plans to sell $13B in convertible notes due 2030, the first time it has used such financing since the dot-com era, after selling ~$97B in bonds in 2026&nbsp; &mdash;&nbsp; Even Amazon is running out of easy ways to pay for AI.&nbsp; &mdash;&nbsp; The company said Tuesday morning that it plans to sell $13 billion &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p31#a261201p31",
+          "title": "Amazon plans to sell $13B in convertible notes due 2030, the first time it has used such financing since the dot-com era, after selling ~$97B in bonds in 2026 (Todd Bishop/GeekWire)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Google updates Antigravity's ToS after a developer's Google account ban went viral, saying Antigravity violations won't trigger broader Google account bans (Ben Schoon/9to5Google)",
+      "url": "https://www.techmeme.com/261201/p30#a261201p30",
+      "summary": "\n Ben Schoon / 9to5Google:\nGoogle updates Antigravity's ToS after a developer's Google account ban went viral, saying Antigravity violations won't trigger broader Google account bans&nbsp; &mdash;&nbsp; Following a viral case where a user's account was banned, Google has updated the terms of service for Antigravity &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p30#a261201p30",
+          "title": "Google updates Antigravity's ToS after a developer's Google account ban went viral, saying Antigravity violations won't trigger broader Google account bans (Ben Schoon/9to5Google)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Sources: the White House did not direct Jensen Huang to claim executive privilege during his testimony; some lawmakers worry he may avoid answering questions (Kate Sullivan/Bloomberg)",
+      "url": "https://www.techmeme.com/261201/p29#a261201p29",
+      "summary": "\n Kate Sullivan / Bloomberg:\nSources: the White House did not direct Jensen Huang to claim executive privilege during his testimony; some lawmakers worry he may avoid answering questions&nbsp; &mdash;&nbsp; The White House did not direct Nvidia Corp. Chief Executive Officer Jensen Huang to claim executive privilege during &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p29#a261201p29",
+          "title": "Sources: the White House did not direct Jensen Huang to claim executive privilege during his testimony; some lawmakers worry he may avoid answering questions (Kate Sullivan/Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "MWM, which offers 70+ consumer apps across music, creativity, photo, video, and wellbeing, including the Edjing DJ app, which has 250M+ downloads, raised $150M (Duncan Riley/SiliconANGLE)",
+      "url": "https://www.techmeme.com/261201/p28#a261201p28",
+      "summary": "\n Duncan Riley / SiliconANGLE:\nMWM, which offers 70+ consumer apps across music, creativity, photo, video, and wellbeing, including the Edjing DJ app, which has 250M+ downloads, raised $150M&nbsp; &mdash;&nbsp; Consumer mobile app publisher MWM SAS today announced that it has secured $150 million in new financing to pursue larger and more frequent app acquisitions.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p28#a261201p28",
+          "title": "MWM, which offers 70+ consumer apps across music, creativity, photo, video, and wellbeing, including the Edjing DJ app, which has 250M+ downloads, raised $150M (Duncan Riley/SiliconANGLE)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Nvidia CFO Colette Kress, who served as interim CEO during Jensen Huang's ouster, says the company's momentum and growth remain intact after the scandal (Bloomberg)",
+      "url": "https://www.techmeme.com/261201/p27#a261201p27",
+      "summary": "\n Bloomberg:\nNvidia CFO Colette Kress, who served as interim CEO during Jensen Huang's ouster, says the company's momentum and growth remain intact after the scandal&nbsp; &mdash;&nbsp; Nvidia Corp. Chief Financial Officer Colette Kress said the company's momentum remains intact after weeks of upheaval and downplayed concerns &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p27#a261201p27",
+          "title": "Nvidia CFO Colette Kress, who served as interim CEO during Jensen Huang's ouster, says the company's momentum and growth remain intact after the scandal (Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Petual, which builds AI tools to help companies with Sarbanes-Oxley financial compliance, raised a $25M Series A led by Iconiq, taking its total raised to $45M (Camila Grigera Naón/Fortune)",
+      "url": "https://www.techmeme.com/261201/p26#a261201p26",
+      "summary": "\n Camila Grigera Na&oacute;n / Fortune:\nPetual, which builds AI tools to help companies with Sarbanes-Oxley financial compliance, raised a $25M Series A led by Iconiq, taking its total raised to $45M&nbsp; &mdash;&nbsp; In the wake of accounting scandals that led to the collapse of corporate giants Enron and WorldCom, Congress required companies to add new controls.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p26#a261201p26",
+          "title": "Petual, which builds AI tools to help companies with Sarbanes-Oxley financial compliance, raised a $25M Series A led by Iconiq, taking its total raised to $45M (Camila Grigera Naón/Fortune)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Hut 8 signs an 18-year, $7.2B lease with an unnamed frontier AI lab, expecting to earn an average of $400M per year in net operating income; HUT jumps 13%+ (James Hunt/The Block)",
+      "url": "https://www.techmeme.com/261201/p25#a261201p25",
+      "summary": "\n James Hunt / The Block:\nHut 8 signs an 18-year, $7.2B lease with an unnamed frontier AI lab, expecting to earn an average of $400M per year in net operating income; HUT jumps 13%+&nbsp; &mdash;&nbsp; Hut 8 plans to complete its first in-house AI data center build-out in Q2 2027, using about 200 MW of existing energized utility capacity.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p25#a261201p25",
+          "title": "Hut 8 signs an 18-year, $7.2B lease with an unnamed frontier AI lab, expecting to earn an average of $400M per year in net operating income; HUT jumps 13%+ (James Hunt/The Block)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Eon, a cloud backup startup that simulates customers' companies to help mitigate AI agent risks, raised a $250M Series E at a $7B valuation, up from $4B in 2025 (Nick Lichtenberg/Fortune)",
+      "url": "https://www.techmeme.com/261201/p24#a261201p24",
+      "summary": "\n Nick Lichtenberg / Fortune:\nEon, a cloud backup startup that simulates customers' companies to help mitigate AI agent risks, raised a $250M Series E at a $7B valuation, up from $4B in 2025&nbsp; &mdash;&nbsp; Eon, a cloud data-protection startup founded less than three years ago by veterans of Amazon Web Services &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p24#a261201p24",
+          "title": "Eon, a cloud backup startup that simulates customers' companies to help mitigate AI agent risks, raised a $250M Series E at a $7B valuation, up from $4B in 2025 (Nick Lichtenberg/Fortune)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "YouTube rolls out its 2026 Recap globally, with a \"scrapbook\" timeline of users' viewing since 2020 and new stats on podcasts, movie genres, and Shorts topics (Jess Weatherbed/The Verge)",
+      "url": "https://www.techmeme.com/261201/p23#a261201p23",
+      "summary": "\n Jess Weatherbed / The Verge:\nYouTube rolls out its 2026 Recap globally, with a &ldquo;scrapbook&rdquo; timeline of users' viewing since 2020 and new stats on podcasts, movie genres, and Shorts topics&nbsp; &mdash;&nbsp; The annual insights include a six-year visual timeline and scratch-card style trivia questions.&#65279;",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p23#a261201p23",
+          "title": "YouTube rolls out its 2026 Recap globally, with a \"scrapbook\" timeline of users' viewing since 2020 and new stats on podcasts, movie genres, and Shorts topics (Jess Weatherbed/The Verge)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Prepared remarks: Jensen Huang says Nvidia complied with all US export controls and \"Megaspeed did not divert chips to China, to the best of my knowledge\" (Punchbowl News)",
+      "url": "https://www.techmeme.com/261201/p22#a261201p22",
+      "summary": " Punchbowl News:\nPrepared remarks: Jensen Huang says Nvidia complied with all US export controls and &ldquo;Megaspeed did not divert chips to China, to the best of my knowledge&rdquo;&nbsp; &mdash;&nbsp; 1 Statement of Jensen Huang Chairman Mast, Ranking Member Meeks, Chairman Moolenaar, Ranking Member Khanna &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p22#a261201p22",
+          "title": "Prepared remarks: Jensen Huang says Nvidia complied with all US export controls and \"Megaspeed did not divert chips to China, to the best of my knowledge\" (Punchbowl News)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Prepared remarks: Jensen Huang says he did not give sensitive information to alleged Chinese spy Alice Huang, as he appears before a closed-door House hearing (Demetri Sevastopulo/Financial Times)",
+      "url": "https://www.techmeme.com/261201/p21#a261201p21",
+      "summary": "\n Demetri Sevastopulo / Financial Times:\nPrepared remarks: Jensen Huang says he did not give sensitive information to alleged Chinese spy Alice Huang, as he appears before a closed-door House hearing&nbsp; &mdash;&nbsp; Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p21#a261201p21",
+          "title": "Prepared remarks: Jensen Huang says he did not give sensitive information to alleged Chinese spy Alice Huang, as he appears before a closed-door House hearing (Demetri Sevastopulo/Financial Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Silent speech startup Tacit, which raised $68.5M in June and $20M in 2024, unveils test headphones that use radio waves and AI to turn mouthed words into text (New York Times)",
+      "url": "https://www.techmeme.com/261201/p20#a261201p20",
+      "summary": "\n New York Times:\nSilent speech startup Tacit, which raised $68.5M in June and $20M in 2024, unveils test headphones that use radio waves and AI to turn mouthed words into text&nbsp; &mdash;&nbsp; Visuals by Camille Cohen&nbsp; &mdash;&nbsp; Every day from 6 a.m. to 10 p.m., roughly two dozen people sit in phone booths in an office &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p20#a261201p20",
+          "title": "Silent speech startup Tacit, which raised $68.5M in June and $20M in 2024, unveils test headphones that use radio waves and AI to turn mouthed words into text (New York Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Baidu's new AI marketplace Token Exchange no longer lists OpenAI and Google models, after a reporter's inquiries; OpenAI confirms the listings were unauthorized (J.D. Capelouto/Semafor)",
+      "url": "https://www.techmeme.com/261201/p19#a261201p19",
+      "summary": "\n J.D. Capelouto / Semafor:\nBaidu's new AI marketplace Token Exchange no longer lists OpenAI and Google models, after a reporter's inquiries; OpenAI confirms the listings were unauthorized&nbsp; &mdash;&nbsp; Premium AI models from OpenAI and Google disappeared from the Chinese tech firm Baidu's new AI marketplace following Semafor's questions &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261201/p19#a261201p19",
+          "title": "Baidu's new AI marketplace Token Exchange no longer lists OpenAI and Google models, after a reporter's inquiries; OpenAI confirms the listings were unauthorized (J.D. Capelouto/Semafor)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "openai",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "title": "OpenAI and AWS expand partnership at re:Invent"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+          "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+          "title": "Google expands its tools for publishers as search traffic dries up"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+          "title": "Huang defends China chip strategy, denies national security violations"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+          "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future."
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "summary": "",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "deepmind",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "deepmind",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "url": "https://www.qbitai.com/2026/12/514312.html",
+      "summary": "“造车不是主要瓶颈了”",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/514312.html",
+          "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "url": "https://www.qbitai.com/2026/12/514272.html",
+      "summary": "技术红利正在向建模之外的制作链条扩散。",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/514272.html",
+          "title": "让怪兽在游戏中跳“闪身步”，总共分几步？"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/514239.html",
+          "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "summary": "用更少的Token，兑现更强的智能。",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/514193.html",
+          "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/514133.html",
+          "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/514127.html",
+          "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/514115.html",
+          "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/514071.html",
+          "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+      "url": "https://www.qbitai.com/2026/12/514038.html",
+      "summary": "不必从头训模型",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/514038.html",
+          "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "url": "https://www.qbitai.com/2026/12/514008.html",
+      "summary": "全球AI前沿研究，又盯上了游戏",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/514008.html",
+          "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+      "url": "https://huggingface.co/papers/2611.38800",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.38800",
+          "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+      "url": "https://huggingface.co/papers/2611.34821",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.34821",
+          "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "url": "https://huggingface.co/papers/2611.36464",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.36464",
+          "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Skill-Venus: Towards Agent-Oriented Skill Search",
+      "url": "https://huggingface.co/papers/2611.38132",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.38132",
+          "title": "Skill-Venus: Towards Agent-Oriented Skill Search"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "When Does Temporal Grounding Help Video Reasoning?",
+      "url": "https://huggingface.co/papers/2611.37452",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.37452",
+          "title": "When Does Temporal Grounding Help Video Reasoning?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+      "url": "https://huggingface.co/papers/2611.38006",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.38006",
+          "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Eidetic Code World Model",
+      "url": "https://huggingface.co/papers/2611.28878",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.28878",
+          "title": "Eidetic Code World Model"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+      "url": "https://huggingface.co/papers/2611.40972",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.40972",
+          "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "url": "https://huggingface.co/papers/2611.41909",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.41909",
+          "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Mundo: Towards Customizable World Models",
+      "url": "https://huggingface.co/papers/2611.37932",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.37932",
+          "title": "Mundo: Towards Customizable World Models"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Native Scalable Memory Models with Transformers",
+      "url": "https://huggingface.co/papers/2611.37432",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.37432",
+          "title": "Native Scalable Memory Models with Transformers"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+      "url": "https://huggingface.co/papers/2611.40933",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.40933",
+          "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+      "url": "https://huggingface.co/papers/2611.41506",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.41506",
+          "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "url": "https://huggingface.co/papers/2611.37943",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.37943",
+          "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+      "url": "https://huggingface.co/papers/2611.36517",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.36517",
+          "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+      "url": "https://huggingface.co/papers/2611.39858",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.39858",
+          "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "url": "https://huggingface.co/papers/2611.41879",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.41879",
+          "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
+      "url": "https://huggingface.co/papers/2611.40295",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.40295",
+          "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+      "url": "https://huggingface.co/papers/2611.40926",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.40926",
+          "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Native Position Reindexing for Sparse Attention",
+      "url": "https://huggingface.co/papers/2611.37952",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2611.37952",
+          "title": "Native Position Reindexing for Sparse Attention"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Xbox finds a way forward for its Blade game and Arkane",
+      "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
+      "summary": "Microsoft is close to finalizing a deal to divest Arkane Lyon, the development studio behind the Dishonored games and the upcoming Blade title. Sources familiar with Xbox's plans tell me that Microsoft's gaming arm has weighed up several options for the French studio, including selling to Ubisoft. Bloomberg reported last month that bidders for Arkane [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
+          "title": "Xbox finds a way forward for its Blade game and Arkane"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Threads will let you suggest and vote for new communities",
+      "url": "https://www.theverge.com/tech/1048128/threads-vote-new-communities",
+      "summary": "Threads will now allow you to suggest new communities on the platform. Once you've picked a topic, you can share your idea with other users, who will vote on making it a community. Threads first began testing communities last year as a way to connect people with similar interests. It started by creating dedicated spaces [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1048128/threads-vote-new-communities",
+          "title": "Threads will let you suggest and vote for new communities"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Disney Plus finishes adding Hulu’s biggest features",
+      "url": "https://www.theverge.com/streaming/1048107/disney-plus-hulu-combined-app-launch",
+      "summary": "The Disney Plus app is finally finishing its merge with Hulu. An update rolling out over the next few days will give Hulu with Live TV subscribers access to more than 100 channels through Disney Plus, along with premium streaming add-ons. This update will complete Disney's years-long effort to combine its streaming apps, which began [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/streaming/1048107/disney-plus-hulu-combined-app-launch",
+          "title": "Disney Plus finishes adding Hulu’s biggest features"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
+      "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+      "summary": "Mercedes-Benz announced a \"strategic collaboration\" with Meta today with the goal of improving how smart glasses integrate and work with a vehicle's infotainment system. The partnership will initially focus on streamlining audio-based interactions between a driver wearing Meta smart glasses and Mercedes-Benz vehicles featuring a front passenger display running the automaker's MB.OS operating system. Drivers [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+          "title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+          "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Cyber Monday is over, but some great deals haven’t ended yet",
+      "url": "https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026",
+      "summary": "Just as Black Friday deals materialized days before the annual shopping bonanza, not every deal has disappeared at once following Cyber Monday. However, there are significantly fewer available today, and the deals remaining typically aren’t happening at the same wide range of retailers. While far from being the last call for holiday deals (Black Friday’s [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026",
+          "title": "Cyber Monday is over, but some great deals haven’t ended yet"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Insta360’s new 8K action cam has autofocus, swappable lenses, and a variable aperture",
+      "url": "https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture",
+      "summary": "Insta360 announced its new Ace Pro 3 action camera in China today with some major upgrades over the Ace Pro 2 that launched two years ago. The Ace Pro 3 carries forward features like an 8K sensor and a 2.5-inch hinged touchscreen on the back, but adds new functionality including swappable lenses, autofocus, and a [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture",
+          "title": "Insta360’s new 8K action cam has autofocus, swappable lenses, and a variable aperture"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "GTA VI is so big that I keep discovering new things even after beating it",
+      "url": "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
+      "summary": "Over the weekend, I watched an Instagram video of a player robbing a jewelry store in Grand Theft Auto VI armed only with a six-pack of beer. Because it wasn't technically a weapon, the booze didn't immediately alert the guards, and the player was able to use this lax security to pounce, tossing bottles at [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
+          "title": "GTA VI is so big that I keep discovering new things even after beating it"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "YouTube’s yearly video Recap lets you look all the way back to 2020",
+      "url": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
+      "summary": "YouTube has brought back its annual review of your video-watching habits, and this year it's letting you look back to see how your tastes have changed since 2020. The 2026 YouTube Recap includes a \"scrapbook\" that provides a six-year visual timeline of your video history, alongside a \"scratch-off card style\" trivia experience with three questions [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
+          "title": "YouTube’s yearly video Recap lets you look all the way back to 2020"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The three crucial questions facing Jensen Huang on Capitol Hill",
+      "url": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+      "summary": "Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+          "title": "The three crucial questions facing Jensen Huang on Capitol Hill"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "‘Andy has gripped this now’: how Burnham learnt to start worrying about AI",
+      "url": "https://www.ft.com/content/017810de-fc54-4459-8bbe-0d81fcd5ffd5?syn-25a6b1a6=1",
+      "summary": "Prime minister’s latest moves in effect acknowledge the flaws in his government’s initial approach to the technology",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/017810de-fc54-4459-8bbe-0d81fcd5ffd5?syn-25a6b1a6=1",
+          "title": "‘Andy has gripped this now’: how Burnham learnt to start worrying about AI"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Huang says he did not give sensitive information to suspected Chinese spy",
+      "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+      "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+          "title": "Huang says he did not give sensitive information to suspected Chinese spy"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Huang to be grilled by Congress over affair with suspected spy",
+      "url": "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1",
+      "summary": "Also in today’s newsletter, is America’s fracking boom over?",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1",
+          "title": "Huang to be grilled by Congress over affair with suspected spy"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Trump and Huang can’t save each other",
+      "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
+      "summary": "Going all in on the Nvidia founder is the US president’s biggest gamble — and it might not pay off in post-midterm America",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
+          "title": "Trump and Huang can’t save each other"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Banks must speed up efforts to protect encryption against quantum threat, says Lloyds boss",
+      "url": "https://www.ft.com/content/7cc65862-fb6b-4a59-9339-d8f97303ce74?syn-25a6b1a6=1",
+      "summary": "Financial services industry set to upgrade systems in the 2030s, but Charlie Nunn warns that timeframe will need to be brought forward",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/7cc65862-fb6b-4a59-9339-d8f97303ce74?syn-25a6b1a6=1",
+          "title": "Banks must speed up efforts to protect encryption against quantum threat, says Lloyds boss"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+      "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+      "summary": "AI start-up’s announcement sparks security concerns from global cryptographers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+          "title": "Anthropic discovers theoretical way to solve complex maths used in encryption"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "How AI became the biggest threat to global finance",
+      "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
+      "summary": "The technology could cause bank runs, market meltdowns and major security breaches. Do regulators need to do more?",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
+          "title": "How AI became the biggest threat to global finance"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "FTAV’s further reading",
+      "url": "https://www.ft.com/content/15168183-adbc-4a6f-b661-c6ac4ff90e76",
+      "summary": "AI wingman; bell hero; cyber security; curiosity; Manure",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/15168183-adbc-4a6f-b661-c6ac4ff90e76",
+          "title": "FTAV’s further reading"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenAI’s high-stakes fundraising",
+      "url": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18?syn-25a6b1a6=1",
+      "summary": "The AI company’s investors are increasingly concerned about its valuation and ability to raise cash",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18?syn-25a6b1a6=1",
+          "title": "OpenAI’s high-stakes fundraising"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "World’s biggest miners suffer $500bn hit as AI boom fades",
+      "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
+      "summary": "MSCI metals and mining index has fallen by more than a quarter since peaking in August",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
+          "title": "World’s biggest miners suffer $500bn hit as AI boom fades"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Asian chip suppliers are more than just one big AI trade",
+      "url": "https://www.ft.com/content/e9f42273-94cd-42a0-a014-38db731aa9cc?syn-25a6b1a6=1",
+      "summary": "Companies can be exposed to different parts of the supply chain, cushioning them against changing expectations",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/e9f42273-94cd-42a0-a014-38db731aa9cc?syn-25a6b1a6=1",
+          "title": "Asian chip suppliers are more than just one big AI trade"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenAI investor doubts grow over valuation and cash needs",
+      "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
+      "summary": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
+          "title": "OpenAI investor doubts grow over valuation and cash needs"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls",
+      "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
+      "summary": "UK-based neocloud’s lease agreements with Chinese customers are more extensive than previously understood",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
+          "title": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+      "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8?syn-25a6b1a6=1",
+      "summary": "Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8?syn-25a6b1a6=1",
+          "title": "AI boom boosts South Korea’s annual exports to $1tn for first time"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
+      "url": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
+      "summary": "Managing partner David Gross says technology has helped expand potential buyout targets for private equity firms",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
+          "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "US tech stocks rise at end of bruising month",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+          "title": "US tech stocks rise at end of bruising month"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "China controls export of ‘legged’ robots with possible military use",
+      "url": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1",
+      "summary": "New rules cover some advanced humanoid automatons as Beijing builds chokeholds in advanced technologies",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1",
+          "title": "China controls export of ‘legged’ robots with possible military use"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.  NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware.  Aerial Sense includes software, developer tools, datasets [&#8230;]",
+      "score": 70.0,
+      "sources": [
+        {
+          "name": "nvidia_blog",
+          "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+          "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.  NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&#8230;]",
+      "score": 70.0,
+      "sources": [
+        {
+          "name": "nvidia_blog",
+          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+          "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed [&#8230;]",
+      "score": 70.0,
+      "sources": [
+        {
+          "name": "nvidia_blog",
+          "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+          "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.  Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone [&#8230;]",
+      "score": 70.0,
+      "sources": [
+        {
+          "name": "nvidia_blog",
+          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+          "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor [&#8230;]",
+      "score": 70.0,
+      "sources": [
+        {
+          "name": "nvidia_blog",
+          "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+          "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing.  In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety.  These investments are creating jobs across skilled trades, [&#8230;]",
+      "score": 70.0,
+      "sources": [
+        {
+          "name": "nvidia_blog",
+          "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+          "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "summary": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations.  Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared [&#8230;]",
+      "score": 70.0,
+      "sources": [
+        {
+          "name": "nvidia_blog",
+          "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+          "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers.  Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has [&#8230;]",
+      "score": 70.0,
+      "sources": [
+        {
+          "name": "nvidia_blog",
+          "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+          "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, [&#8230;]",
+      "score": 70.0,
+      "sources": [
+        {
+          "name": "nvidia_blog",
+          "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+          "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device"
+        }
+      ],
+      "duplicate_count": 1
+    }
+  ]
+}

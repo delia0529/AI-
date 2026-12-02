@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-02",
+  "issue": "No.077",
+  "weekday": "周三",
+  "generated_at": "2026-12-02 22:40 CST",
+  "window": "2026-12-02 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-02 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-02 的当日条目：NSA advises immediate transition to post-quantum cryptography。讨论热度 1387 分、792 条评论；出处 nsa.gov。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 1387 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "nsa.gov"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · NSA advises immediate transition to post",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+            }
+          ]
+        },
+        {
+          "title": "Don't Trust People Who Talk Like This",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-02 的当日条目：Don't Trust People Who Talk Like This。讨论热度 858 分、395 条评论；出处 honest-broker.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 858 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "honest-broker.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Don't Trust People Who Talk Like This",
+              "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this"
+            }
+          ]
+        },
+        {
+          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-02 的当日条目：CellGemma – Model built to help accelerate discovery of new cancer therapies。讨论热度 558 分、108 条评论；出处 deepmind.google。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 558 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "deepmind.google"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · CellGemma – Model built to help accelera",
+              "url": "https://deepmind.google/models/gemma/cellgemma/"
+            }
+          ]
+        },
+        {
+          "title": "Objections to \"AI\"",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-02 的当日条目：Objections to \"AI\"。讨论热度 459 分、670 条评论；出处 eugenrochko.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 459 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "eugenrochko.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Objections to \"AI\"",
+              "url": "https://eugenrochko.com/robots"
+            }
+          ]
+        },
+        {
+          "title": "Code-driven AI illustrations are more useful than images from image models",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-02 的当日条目：Code-driven AI illustrations are more useful than images from image models。讨论热度 442 分、197 条评论；出处 simonwillison.net。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 442 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "simonwillison.net"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Code-driven AI illustrations are more us",
+              "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+            }
+          ]
+        },
+        {
+          "title": "What to Make of the NSA Advisory",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-02 的当日条目：What to Make of the NSA Advisory。讨论热度 352 分、110 条评论；出处 words.filippo.io。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 352 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "words.filippo.io"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · What to Make of the NSA Advisory",
+              "url": "https://words.filippo.io/nsa-advisory/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

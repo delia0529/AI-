@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-05",
+  "issue": "No.079",
+  "weekday": "周六",
+  "generated_at": "2026-12-05 08:58 CST",
+  "window": "2026-12-05 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-05 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 7 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 7,
+    "clusters": 7,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "browser",
+      "index": "02",
+      "name": "AI 浏览器与端侧工作流",
+      "en": "BROWSER & EDGE WORKFLOW",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Tinybrowser: A browser running directly in the browser",
+          "category": "浏览器 / 端侧工作流",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-05 的当日条目：Tinybrowser: A browser running directly in the browser。讨论热度 109 分、44 条评论；出处 tinybrowser.ericc.ch。",
+          "insight": "该条属于浏览器 / 端侧工作流方向，当日获得 109 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "tinybrowser.ericc.ch"
+          ],
+          "tags": [
+            "#补录",
+            "#端侧AI"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Tinybrowser: A browser running directly ",
+              "url": "https://tinybrowser.ericc.ch/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-05 的当日条目：My OpenAI Dot made a discovery without me asking。讨论热度 541 分、229 条评论；出处 echo.ls。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 541 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "echo.ls"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · My OpenAI Dot made a discovery without m",
+              "url": "https://echo.ls/dots-cwc/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-05 的当日条目：OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]。讨论热度 185 分、109 条评论；出处 github.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 185 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "github.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · OpenAI: Smooth four-dimensional Poincaré",
+              "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-05 的当日条目：Make Me a Million-Bench: a benchmark where AIs build companies in the real world。讨论热度 94 分、66 条评论；出处 andonlabs.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 94 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "andonlabs.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Make Me a Million-Bench: a benchmark whe",
+              "url": "https://andonlabs.com/evals/mmm-bench"
+            }
+          ]
+        },
+        {
+          "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-05 的当日条目：BetterSPICE is a free, open-source SPICE circuit simulator。讨论热度 86 分、28 条评论；出处 bspicesim.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 86 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "bspicesim.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · BetterSPICE is a free, open-source SPICE",
+              "url": "https://bspicesim.com/"
+            }
+          ]
+        },
+        {
+          "title": "What broke when I enabled PQC for Git and SSH",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-05 的当日条目：What broke when I enabled PQC for Git and SSH。讨论热度 85 分、33 条评论；出处 nordlenord.github.io。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 85 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "nordlenord.github.io"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · What broke when I enabled PQC for Git an",
+              "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+            }
+          ]
+        },
+        {
+          "title": "Submitted by",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-05 当日论文归档中的条目：Submitted by。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2611.41659"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

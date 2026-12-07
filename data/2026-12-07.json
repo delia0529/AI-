@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-07",
+  "issue": "No.081",
+  "weekday": "周一",
+  "generated_at": "2026-12-07 09:45 CST",
+  "window": "2026-12-07 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-07 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 8 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 8,
+    "clusters": 8,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "macro",
+      "index": "01",
+      "name": "全球 AI 宏观与政经脉搏",
+      "en": "MACRO & POLICY",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+          "category": "政策、资本与算力供给",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-07 的当日条目：A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit。讨论热度 114 分、33 条评论；出处 inc.com。",
+          "insight": "该条属于政策、资本与算力供给方向，当日获得 114 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "inc.com"
+          ],
+          "tags": [
+            "#补录",
+            "#大厂战略"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · A dispute over a startup CEO’s $4.6M loa",
+              "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
+            }
+          ]
+        },
+        {
+          "title": "Data centers in space don't work",
+          "category": "政策、资本与算力供给",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-07 的当日条目：Data centers in space don't work。讨论热度 111 分、180 条评论；出处 postquantum.com。",
+          "insight": "该条属于政策、资本与算力供给方向，当日获得 111 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "postquantum.com"
+          ],
+          "tags": [
+            "#补录",
+            "#大厂战略"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Data centers in space don't work",
+              "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-07 的当日条目：Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>。讨论热度 463 分、94 条评论；出处 chetaslua.github.io。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 463 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "chetaslua.github.io"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Pelican Ride – a 3D ASCII pelican on a b",
+              "url": "https://chetaslua.github.io/pelican-ride/"
+            }
+          ]
+        },
+        {
+          "title": "Anonymous Lean proof of resolution of singularities",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-07 的当日条目：Anonymous Lean proof of resolution of singularities。讨论热度 398 分、256 条评论；出处 math.ias.edu。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 398 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "math.ias.edu"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Anonymous Lean proof of resolution of si",
+              "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+            }
+          ]
+        },
+        {
+          "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-07 的当日条目：I spent $715 trying to claim the Pangram bounty using the LessWrong corpus。讨论热度 145 分、104 条评论；出处 lesswrong.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 145 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "lesswrong.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · I spent $715 trying to claim the Pangram",
+              "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+            }
+          ]
+        },
+        {
+          "title": "FreeCAD 26.3 released, moving to three releases a year",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-07 的当日条目：FreeCAD 26.3 released, moving to three releases a year。讨论热度 120 分、56 条评论；出处 github.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 120 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "github.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · FreeCAD 26.3 released, moving to three r",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+            }
+          ]
+        },
+        {
+          "title": "Submitted by",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-07 当日论文归档中的条目：Submitted by。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.04464"
+            }
+          ]
+        },
+        {
+          "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-07 当日论文归档中的条目：ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.04464"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

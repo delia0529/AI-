@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08",
+  "issue": "No.082",
+  "weekday": "周二",
+  "generated_at": "2026-12-08 11:49 CST",
+  "window": "2026-12-08 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-08 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Ten years ago I asked HN for help",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-08 的当日条目：Ten years ago I asked HN for help。讨论热度 434 分、59 条评论；出处 news.ycombinator.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 434 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "news.ycombinator.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Ten years ago I asked HN for help",
+              "url": "https://news.ycombinator.com/item?id=50805617"
+            }
+          ]
+        },
+        {
+          "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-08 的当日条目：Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'。讨论热度 267 分、140 条评论；出处 techcrunch.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 267 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "techcrunch.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Allstate CEO: widespread tech outage was",
+              "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+            }
+          ]
+        },
+        {
+          "title": "Finding a zero-day RCE in Zoom's custom video codec",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-08 的当日条目：Finding a zero-day RCE in Zoom's custom video codec。讨论热度 228 分、38 条评论；出处 mrbruh.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 228 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "mrbruh.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Finding a zero-day RCE in Zoom's custom ",
+              "url": "https://mrbruh.com/zoom/"
+            }
+          ]
+        },
+        {
+          "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-08 的当日条目：Neural Deformable Optimizer: a learned iterative solver for cloth simulation。讨论热度 129 分、14 条评论；出处 zhoujingyu.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 129 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "zhoujingyu.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Neural Deformable Optimizer: a learned i",
+              "url": "https://zhoujingyu.com/nedo/"
+            }
+          ]
+        },
+        {
+          "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-08 的当日条目：Building a theorem prover in pure TypeScript Types and proving Riemann with it。讨论热度 81 分、32 条评论；出处 github.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 81 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "github.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Building a theorem prover in pure TypeSc",
+              "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis"
+            }
+          ]
+        },
+        {
+          "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-08 的当日条目：Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows。讨论热度 68 分、17 条评论；出处 postbirdapp.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 68 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "postbirdapp.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Show HN: Postbird – Lightweight Postgres",
+              "url": "https://postbirdapp.com/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

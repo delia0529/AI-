@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-09",
+  "issue": "No.083",
+  "weekday": "周三",
+  "generated_at": "2026-12-09 12:41 CST",
+  "window": "2026-12-09 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-09 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 8 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 8,
+    "clusters": 8,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "macro",
+      "index": "01",
+      "name": "全球 AI 宏观与政经脉搏",
+      "en": "MACRO & POLICY",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Building a networking switch ASIC chip",
+          "category": "政策、资本与算力供给",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-09 的当日条目：Building a networking switch ASIC chip。讨论热度 93 分、8 条评论；出处 essenceia.github.io。",
+          "insight": "该条属于政策、资本与算力供给方向，当日获得 93 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "essenceia.github.io"
+          ],
+          "tags": [
+            "#补录",
+            "#大厂战略"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Building a networking switch ASIC chip",
+              "url": "https://essenceia.github.io/projects/expresso/"
+            }
+          ]
+        },
+        {
+          "title": "The Intel 8087 chip: logarithm algorithms",
+          "category": "政策、资本与算力供给",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-09 的当日条目：The Intel 8087 chip: logarithm algorithms。讨论热度 85 分、20 条评论；出处 righto.com。",
+          "insight": "该条属于政策、资本与算力供给方向，当日获得 85 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "righto.com"
+          ],
+          "tags": [
+            "#补录",
+            "#大厂战略"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · The Intel 8087 chip: logarithm algorithm",
+              "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-09 的当日条目：Anneal – Formal verification for Rust programs in Lean 4。讨论热度 435 分、125 条评论；出处 github.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 435 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "github.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Anneal – Formal verification for Rust pr",
+              "url": "https://github.com/google/anneal"
+            }
+          ]
+        },
+        {
+          "title": "GameStop exits its entire Bitcoin position at below purchase price",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-09 的当日条目：GameStop exits its entire Bitcoin position at below purchase price。讨论热度 270 分、177 条评论；出处 coindesk.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 270 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "coindesk.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · GameStop exits its entire Bitcoin positi",
+              "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"
+            }
+          ]
+        },
+        {
+          "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-09 的当日条目：Kodak Revives Microfilm for Long-Term Records Preservation。讨论热度 198 分、87 条评论；出处 kodak.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 198 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "kodak.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Kodak Revives Microfilm for Long-Term Re",
+              "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+            }
+          ]
+        },
+        {
+          "title": "AI made me quit my developer career",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-09 的当日条目：AI made me quit my developer career。讨论热度 91 分、108 条评论；出处 isellsoap.net。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 91 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "isellsoap.net"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · AI made me quit my developer career",
+              "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/"
+            }
+          ]
+        },
+        {
+          "title": "Submitted by",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-09 当日论文归档中的条目：Submitted by。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.09708"
+            }
+          ]
+        },
+        {
+          "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-09 当日论文归档中的条目：ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.09708"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

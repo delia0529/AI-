@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-10",
+  "issue": "No.084",
+  "weekday": "周四",
+  "generated_at": "2026-12-10 15:20 CST",
+  "window": "2026-12-10 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-10 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-10 的当日条目：GitHub Sponsors took a $1k fee on a $1k donation。讨论热度 1402 分、302 条评论；出处 hyperknot.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 1402 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "hyperknot.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · GitHub Sponsors took a $1k fee on a $1k ",
+              "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+            }
+          ]
+        },
+        {
+          "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-10 的当日条目：Cloudflare's forced withdrawal of 1.1.1.1 from Belgium。讨论热度 617 分、356 条评论；出处 blog.cloudflare.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 617 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "blog.cloudflare.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Cloudflare's forced withdrawal of 1.1.1.",
+              "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+            }
+          ]
+        },
+        {
+          "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-10 的当日条目：Danish nonprofit Facebook alternative passed its two-year user goal in two days。讨论热度 438 分、197 条评论；出处 maccus.fr。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 438 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "maccus.fr"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Danish nonprofit Facebook alternative pa",
+              "url": "https://maccus.fr/en/theta-danish-social-network/"
+            }
+          ]
+        },
+        {
+          "title": "Run iOS 27 as an App on Android",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-10 的当日条目：Run iOS 27 as an App on Android。讨论热度 405 分、139 条评论；出处 github.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 405 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "github.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Run iOS 27 as an App on Android",
+              "url": "https://github.com/tiann/iDroid"
+            }
+          ]
+        },
+        {
+          "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-10 的当日条目：A bill to provide for federal oversight of frontier AI [pdf]。讨论热度 390 分、298 条评论；出处 sarajacobs.house.gov。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 390 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "sarajacobs.house.gov"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · A bill to provide for federal oversight ",
+              "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-10 的当日条目：Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)。讨论热度 206 分、46 条评论；出处 fortiguard.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 206 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "fortiguard.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Fortinet confirms FortiManager auth bypa",
+              "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

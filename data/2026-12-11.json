@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-11",
+  "issue": "No.085",
+  "weekday": "周五",
+  "generated_at": "2026-12-11 16:20 CST",
+  "window": "2026-12-11 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-11 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-11 的当日条目：Dario Amodei wants to destroy open LLMs through the TRACE Act?。讨论热度 1251 分、550 条评论；出处 impidev.substack.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 1251 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "impidev.substack.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Dario Amodei wants to destroy open LLMs ",
+              "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+            }
+          ]
+        },
+        {
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-11 的当日条目：US govt and frontier AI labs plotting to kill off open-weight AI models?。讨论热度 861 分、438 条评论；出处 twitter.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 861 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "twitter.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · US govt and frontier AI labs plotting to",
+              "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+            }
+          ]
+        },
+        {
+          "title": "Is your son an open source AI hacker?",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-11 的当日条目：Is your son an open source AI hacker?。讨论热度 857 分、149 条评论；出处 trustmebrocertificateauthority.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 857 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "trustmebrocertificateauthority.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Is your son an open source AI hacker?",
+              "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+            }
+          ]
+        },
+        {
+          "title": "OpenFace – a permanent archive for open-source AI models",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-11 的当日条目：OpenFace – a permanent archive for open-source AI models。讨论热度 350 分、83 条评论；出处 openface.co。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 350 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "openface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · OpenFace – a permanent archive for open-",
+              "url": "https://openface.co/"
+            }
+          ]
+        },
+        {
+          "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-11 的当日条目：Whoops We All Relied on Microsoft and Got Burned Again。讨论热度 320 分、131 条评论；出处 matduggan.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 320 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "matduggan.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Whoops We All Relied on Microsoft and Go",
+              "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/"
+            }
+          ]
+        },
+        {
+          "title": "Compromising Global Passport, Visa and Immigration Systems",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-11 的当日条目：Compromising Global Passport, Visa and Immigration Systems。讨论热度 298 分、101 条评论；出处 eaton-works.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 298 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "eaton-works.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Compromising Global Passport, Visa and I",
+              "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

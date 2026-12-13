@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-13",
+  "issue": "No.087",
+  "weekday": "周日",
+  "generated_at": "2026-12-13 14:22 CST",
+  "window": "2026-12-13 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-13 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Ask HN: What are you optimistic about?",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-13 的当日条目：Ask HN: What are you optimistic about?。讨论热度 307 分、630 条评论；出处 news.ycombinator.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 307 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "news.ycombinator.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Ask HN: What are you optimistic about?",
+              "url": "https://news.ycombinator.com/item?id=50872798"
+            }
+          ]
+        },
+        {
+          "title": "Memory safe C and C++, checked at compile time",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-13 的当日条目：Memory safe C and C++, checked at compile time。讨论热度 242 分、130 条评论；出处 safe-c-project.github.io。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 242 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "safe-c-project.github.io"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Memory safe C and C++, checked at compil",
+              "url": "https://safe-c-project.github.io/"
+            }
+          ]
+        },
+        {
+          "title": "Installing PWA just became way easier",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-13 的当日条目：Installing PWA just became way easier。讨论热度 237 分、109 条评论；出处 blogs.windows.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 237 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "blogs.windows.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Installing PWA just became way easier",
+              "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+            }
+          ]
+        },
+        {
+          "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-13 的当日条目：Seagate has sold out all of next years HDD supply, raising prices to test demand。讨论热度 229 分、164 条评论；出处 tomshardware.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 229 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "tomshardware.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Seagate has sold out all of next years H",
+              "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+            }
+          ]
+        },
+        {
+          "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-13 的当日条目：As medical bills crush Americans, healthcare CEOs take home $4.3B。讨论热度 187 分、115 条评论；出处 arstechnica.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 187 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "arstechnica.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · As medical bills crush Americans, health",
+              "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+            }
+          ]
+        },
+        {
+          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-13 的当日条目：Extracting Smart Home Device Firmware with Electromagnetic Fault Injection。讨论热度 137 分、20 条评论；出处 github.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 137 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "github.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Extracting Smart Home Device Firmware wi",
+              "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

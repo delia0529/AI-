@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-15",
+  "issue": "No.089",
+  "weekday": "周二",
+  "generated_at": "2026-12-15 20:16 CST",
+  "window": "2026-12-15 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-15 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 7 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 7,
+    "clusters": 7,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "browser",
+      "index": "02",
+      "name": "AI 浏览器与端侧工作流",
+      "en": "BROWSER & EDGE WORKFLOW",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+          "category": "浏览器 / 端侧工作流",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-15 的当日条目：Kill Your Darlings: Your Network Edge Needs to Go。讨论热度 199 分、103 条评论；出处 taggart-tech.com。",
+          "insight": "该条属于浏览器 / 端侧工作流方向，当日获得 199 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "taggart-tech.com"
+          ],
+          "tags": [
+            "#补录",
+            "#端侧AI"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Kill Your Darlings: Your Network Edge Ne",
+              "url": "https://taggart-tech.com/edge/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-15 的当日条目：Researcher releases iOS zero-day after no response from Apple。讨论热度 1142 分、539 条评论；出处 github.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 1142 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "github.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Researcher releases iOS zero-day after n",
+              "url": "https://github.com/lostfnm/hotd0g"
+            }
+          ]
+        },
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-15 的当日条目：GPT-6.3 Astra is a beast at video creation and 3D modeling。讨论热度 882 分、412 条评论；出处 simonwillison.net。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 882 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "simonwillison.net"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · GPT-6.3 Astra is a beast at video creati",
+              "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+            }
+          ]
+        },
+        {
+          "title": "Principles of Loop Engineering",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-15 的当日条目：Principles of Loop Engineering。讨论热度 452 分、303 条评论；出处 jonathannen.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 452 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "jonathannen.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Principles of Loop Engineering",
+              "url": "https://jonathannen.com/principles-of-loop-engineering/"
+            }
+          ]
+        },
+        {
+          "title": "Ask HN: How do I stop getting dumber",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-15 的当日条目：Ask HN: How do I stop getting dumber。讨论热度 383 分、295 条评论；出处 news.ycombinator.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 383 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "news.ycombinator.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Ask HN: How do I stop getting dumber",
+              "url": "https://news.ycombinator.com/item?id=50906074"
+            }
+          ]
+        },
+        {
+          "title": "Go Contributions in the LLM Era",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-15 的当日条目：Go Contributions in the LLM Era。讨论热度 186 分、40 条评论；出处 go.dev。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 186 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "go.dev"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Go Contributions in the LLM Era",
+              "url": "https://go.dev/blog/llm-era"
+            }
+          ]
+        },
+        {
+          "title": "Submitted by",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-15 当日论文归档中的条目：Submitted by。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.18501"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

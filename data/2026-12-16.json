@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-16",
+  "issue": "No.090",
+  "weekday": "周三",
+  "generated_at": "2026-12-16 12:19 CST",
+  "window": "2026-12-16 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-16 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-16 的当日条目：We call upon Congress to protect open source and open-weight A.I.。讨论热度 882 分、300 条评论；出处 openintelligence.foundation。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 882 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "openintelligence.foundation"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · We call upon Congress to protect open so",
+              "url": "https://openintelligence.foundation/protect-open-models/"
+            }
+          ]
+        },
+        {
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-16 的当日条目：Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]。讨论热度 766 分、206 条评论；出处 youtube.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 766 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "youtube.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Rtings discovers TV firmware mentioning ",
+              "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+            }
+          ]
+        },
+        {
+          "title": "I figured out how to handle cell phones in my classroom",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-16 的当日条目：I figured out how to handle cell phones in my classroom。讨论热度 408 分、322 条评论；出处 jaywamsted.substack.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 408 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "jaywamsted.substack.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · I figured out how to handle cell phones ",
+              "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
+            }
+          ]
+        },
+        {
+          "title": "AI attack tools are making margin calls on tech debt",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-16 的当日条目：AI attack tools are making margin calls on tech debt。讨论热度 267 分、185 条评论；出处 krebsonsecurity.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 267 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "krebsonsecurity.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · AI attack tools are making margin calls ",
+              "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+            }
+          ]
+        },
+        {
+          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-16 的当日条目：10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports。讨论热度 172 分、101 条评论；出处 radaibench.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 172 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "radaibench.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · 10 years after \"stop training radiologis",
+              "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+            }
+          ]
+        },
+        {
+          "title": "Way faster lossless compression with LLMs",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-16 的当日条目：Way faster lossless compression with LLMs。讨论热度 148 分、75 条评论；出处 blog.voyageai.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 148 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "blog.voyageai.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Way faster lossless compression with LLM",
+              "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

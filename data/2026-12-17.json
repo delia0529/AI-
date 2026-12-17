@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-17",
+  "issue": "No.091",
+  "weekday": "周四",
+  "generated_at": "2026-12-17 07:11 CST",
+  "window": "2026-12-17 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-17 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 6,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Linux privilege escalation on every kernel from v4.20",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-17 的当日条目：Linux privilege escalation on every kernel from v4.20。讨论热度 312 分、111 条评论；出处 seclists.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 312 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "seclists.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Linux privilege escalation on every kern",
+              "url": "https://seclists.org/oss-sec/2026/q4/1214"
+            }
+          ]
+        },
+        {
+          "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-17 的当日条目：Condemn Alpöge and Anthropic's anti-scientific behavior。讨论热度 207 分、158 条评论；出处 proofsandprompts.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 207 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "proofsandprompts.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Condemn Alpöge and Anthropic's anti-scie",
+              "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+            }
+          ]
+        },
+        {
+          "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-17 的当日条目：PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'。讨论热度 136 分、23 条评论；出处 pgbouncer.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 136 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "pgbouncer.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · PgBouncer 1.26.2 fixes 10 CVEs, includin",
+              "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+            }
+          ]
+        },
+        {
+          "title": "A woman buried in France 23k years ago carried Siberian DNA",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-17 的当日条目：A woman buried in France 23k years ago carried Siberian DNA。讨论热度 61 分、17 条评论；出处 theconversation.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 61 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "theconversation.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · A woman buried in France 23k years ago c",
+              "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635"
+            }
+          ]
+        },
+        {
+          "title": "Submitted by",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-17 当日论文归档中的条目：Submitted by。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.11568"
+            }
+          ]
+        },
+        {
+          "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-17 当日论文归档中的条目：What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.11568"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-18",
+  "issue": "No.092",
+  "weekday": "周五",
+  "generated_at": "2026-12-18 06:30 CST",
+  "window": "2026-12-18 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-18 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 6,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Mathocalypse Tracker",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-18 的当日条目：Mathocalypse Tracker。讨论热度 121 分、87 条评论；出处 defensesindepth.bio。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 121 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "defensesindepth.bio"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Mathocalypse Tracker",
+              "url": "https://defensesindepth.bio/mathocalypse-tracker/"
+            }
+          ]
+        },
+        {
+          "title": "The Hacker News community in your city",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-18 的当日条目：The Hacker News community in your city。讨论热度 104 分、27 条评论；出处 meet.hn。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 104 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "meet.hn"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · The Hacker News community in your city",
+              "url": "https://meet.hn"
+            }
+          ]
+        },
+        {
+          "title": "Π1: Expanding the Horizon of Physical Autonomy",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-18 的当日条目：Π1: Expanding the Horizon of Physical Autonomy。讨论热度 87 分、24 条评论；出处 pi.website。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 87 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "pi.website"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Π1: Expanding the Horizon of Physical Au",
+              "url": "https://www.pi.website/blog/pi1"
+            }
+          ]
+        },
+        {
+          "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-18 的当日条目：Formally Verifying Signal's Security at the Machine-Code Level。讨论热度 46 分、13 条评论；出处 arxiv.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 46 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "arxiv.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Formally Verifying Signal's Security at ",
+              "url": "https://arxiv.org/abs/2612.26424"
+            }
+          ]
+        },
+        {
+          "title": "Submitted by",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-18 当日论文归档中的条目：Submitted by。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.27404"
+            }
+          ]
+        },
+        {
+          "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-18 当日论文归档中的条目：COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.27404"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

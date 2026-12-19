@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-19",
+  "issue": "No.093",
+  "weekday": "周六",
+  "generated_at": "2026-12-19 06:07 CST",
+  "window": "2026-12-19 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-19 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 6,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Expanding our safeguards on AI research",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-19 的当日条目：Expanding our safeguards on AI research。讨论热度 316 分、271 条评论；出处 anthropic.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 316 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "anthropic.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Expanding our safeguards on AI research",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            }
+          ]
+        },
+        {
+          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-19 的当日条目：Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook。讨论热度 138 分、81 条评论；出处 weirdware.io。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 138 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "weirdware.io"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Cyberpunk 2077 playable at 70fps on Linu",
+              "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+            }
+          ]
+        },
+        {
+          "title": "Ask HN: How can one help improve open models?",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-19 的当日条目：Ask HN: How can one help improve open models?。讨论热度 127 分、37 条评论；出处 news.ycombinator.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 127 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "news.ycombinator.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Ask HN: How can one help improve open mo",
+              "url": "https://news.ycombinator.com/item?id=50960937"
+            }
+          ]
+        },
+        {
+          "title": "Muse Video 2",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-19 的当日条目：Muse Video 2。讨论热度 82 分、65 条评论；出处 dev.meta.ai。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 82 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "dev.meta.ai"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Muse Video 2",
+              "url": "https://dev.meta.ai/models/muse-video"
+            }
+          ]
+        },
+        {
+          "title": "Submitted by",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-19 当日论文归档中的条目：Submitted by。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.23279"
+            }
+          ]
+        },
+        {
+          "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-19 当日论文归档中的条目：AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.23279"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

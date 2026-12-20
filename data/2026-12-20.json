@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-20",
+  "issue": "No.094",
+  "weekday": "周日",
+  "generated_at": "2026-12-20 06:12 CST",
+  "window": "2026-12-20 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-20 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 6,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "china",
+      "index": "03",
+      "name": "国内三巨头与本土生态",
+      "en": "CHINA BIG THREE",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "category": "国内厂商与生态",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-20 的当日条目：Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s。讨论热度 187 分、76 条评论；出处 compute.cheap。",
+          "insight": "该条属于国内厂商与生态方向，当日获得 187 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "compute.cheap"
+          ],
+          "tags": [
+            "#补录",
+            "#大厂战略"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Cheapest/Fastest Uncensored DeepSeek v4.",
+              "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Claudnt: A chatbot that refuses every request",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-20 的当日条目：Claudnt: A chatbot that refuses every request。讨论热度 223 分、42 条评论；出处 daniellitt.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 223 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "daniellitt.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Claudnt: A chatbot that refuses every re",
+              "url": "https://www.daniellitt.com/research-preview/"
+            }
+          ]
+        },
+        {
+          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-20 的当日条目：The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q。讨论热度 185 分、148 条评论；出处 alphaxiv.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 185 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "alphaxiv.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · The rank conjecture of Birch and Swinner",
+              "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-20 的当日条目：OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ。讨论热度 83 分、1 条评论；出处 github.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 83 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "github.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · OpenAI's proof of the rank conjecture of",
+              "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+            }
+          ]
+        },
+        {
+          "title": "Submitted by",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-20 当日论文归档中的条目：Submitted by。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.28817"
+            }
+          ]
+        },
+        {
+          "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-20 当日论文归档中的条目：ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.28817"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-22",
+  "issue": "No.096",
+  "weekday": "周二",
+  "generated_at": "2026-12-22 07:29 CST",
+  "window": "2026-12-22 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-22 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 8 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 8,
+    "clusters": 8,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "china",
+      "index": "03",
+      "name": "国内三巨头与本土生态",
+      "en": "CHINA BIG THREE",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "category": "国内厂商与生态",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-22 的当日条目：DeepSeek prices may be causing Anthropic to influence government regulations。讨论热度 479 分、187 条评论；出处 mutable.cc。",
+          "insight": "该条属于国内厂商与生态方向，当日获得 479 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "mutable.cc"
+          ],
+          "tags": [
+            "#补录",
+            "#大厂战略"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · DeepSeek prices may be causing Anthropic",
+              "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+            }
+          ]
+        },
+        {
+          "title": "Kimi K3.2 Flash",
+          "category": "国内厂商与生态",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-22 的当日条目：Kimi K3.2 Flash。讨论热度 477 分、95 条评论；出处 kimi.ai。",
+          "insight": "该条属于国内厂商与生态方向，当日获得 477 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "kimi.ai"
+          ],
+          "tags": [
+            "#补录",
+            "#大厂战略"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Kimi K3.2 Flash",
+              "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-22 的当日条目：Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you。讨论热度 344 分、57 条评论；出处 simonwillison.net。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 344 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "simonwillison.net"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Claude 5.6 Sonnet and Opus, provided Ant",
+              "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-22 的当日条目：Anthropic and Opus 5.6 safeguards block researching your own family tree。讨论热度 289 分、48 条评论；出处 news.ycombinator.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 289 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "news.ycombinator.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Anthropic and Opus 5.6 safeguards block ",
+              "url": "https://news.ycombinator.com/item?id=51000903"
+            }
+          ]
+        },
+        {
+          "title": "Sitting Congress members have ties to Anthropic",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-22 的当日条目：Sitting Congress members have ties to Anthropic。讨论热度 237 分、65 条评论；出处 kevinnbass.github.io。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 237 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "kevinnbass.github.io"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Sitting Congress members have ties to An",
+              "url": "https://kevinnbass.github.io/anthropic-network-money-congress/"
+            }
+          ]
+        },
+        {
+          "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-22 的当日条目：Claude won't finish an XSS audit on my own website without \"Defense Access\"。讨论热度 213 分、53 条评论；出处 comentr.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 213 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "comentr.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Claude won't finish an XSS audit on my o",
+              "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+            }
+          ]
+        },
+        {
+          "title": "Submitted by",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-22 当日论文归档中的条目：Submitted by。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.18102"
+            }
+          ]
+        },
+        {
+          "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+          "category": "论文",
+          "priority": "mid",
+          "facts": "Hugging Face 2026-12-22 当日论文归档中的条目：CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery。",
+          "insight": "当日论文收录，补录期仅记录题名与链接，具体结论以论文原文为准。",
+          "entities": [
+            "huggingface.co"
+          ],
+          "tags": [
+            "#补录",
+            "#论文"
+          ],
+          "sources": [
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.18102"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

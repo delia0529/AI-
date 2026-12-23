@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-23",
+  "issue": "No.097",
+  "weekday": "周三",
+  "generated_at": "2026-12-23 07:10 CST",
+  "window": "2026-12-23 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-23 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Clint Eastwood has died",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-23 的当日条目：Clint Eastwood has died。讨论热度 536 分、134 条评论；出处 nytimes.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 536 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "nytimes.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Clint Eastwood has died",
+              "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+            }
+          ]
+        },
+        {
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-23 的当日条目：Cloudflare's Responsible AI page stops saying they don't train LLMs on your data。讨论热度 392 分、42 条评论；出处 news.ycombinator.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 392 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "news.ycombinator.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Cloudflare's Responsible AI page stops s",
+              "url": "https://news.ycombinator.com/item?id=51016411"
+            }
+          ]
+        },
+        {
+          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-23 的当日条目：UTM 5 brings snapshots and disposable VMs to Apple Virtualization。讨论热度 110 分、3 条评论；出处 github.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 110 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "github.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · UTM 5 brings snapshots and disposable VM",
+              "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+            }
+          ]
+        },
+        {
+          "title": "A woman who mapped the moon",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-23 的当日条目：A woman who mapped the moon。讨论热度 102 分、6 条评论；出处 themarginalian.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 102 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "themarginalian.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · A woman who mapped the moon",
+              "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/"
+            }
+          ]
+        },
+        {
+          "title": "The bitter lesson is still upon us",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-23 的当日条目：The bitter lesson is still upon us。讨论热度 88 分、33 条评论；出处 plicara.ai。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 88 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "plicara.ai"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · The bitter lesson is still upon us",
+              "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/"
+            }
+          ]
+        },
+        {
+          "title": "letting go of an identity",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-23 的当日条目：letting go of an identity。讨论热度 72 分、89 条评论；出处 jaronpate.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 72 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "jaronpate.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · letting go of an identity",
+              "url": "https://jaronpate.com/writing/2026/letting-go"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

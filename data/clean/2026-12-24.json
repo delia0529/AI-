@@ -1,0 +1,2024 @@
+{
+  "date": "2026-12-24",
+  "method": "tfidf-fallback",
+  "threshold": 0.52,
+  "raw_count": 144,
+  "clusters": [
+    {
+      "headline": "NVIDIA/NOCA — GitHub Trending",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "summary": "单日新增 2,957 stars",
+      "score": 3037.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "title": "NVIDIA/NOCA — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "nextlevelbuilder/ui-ux-pro-max-skill — GitHub Trending",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "单日新增 1,249 stars",
+      "score": 1329.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "summary": "",
+      "score": 1142.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://eieio.games/shellvetica/",
+          "title": "Shellvetica"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "kalil0321/reverse-api-engineer — GitHub Trending",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "summary": "单日新增 851 stars",
+      "score": 931.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "title": "kalil0321/reverse-api-engineer — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "ruvnet/RuView — GitHub Trending",
+      "url": "https://github.com/ruvnet/RuView",
+      "summary": "单日新增 649 stars",
+      "score": 729.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/ruvnet/RuView",
+          "title": "ruvnet/RuView — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "summary": "",
+      "score": 665.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "summary": "",
+      "score": 651.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/minimaxir/hacker-news-undocumented",
+          "title": "Undocumented Hacker News Features"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "earendil-works/pi — GitHub Trending",
+      "url": "https://github.com/earendil-works/pi",
+      "summary": "单日新增 526 stars",
+      "score": 606.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/earendil-works/pi",
+          "title": "earendil-works/pi — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "summary": "",
+      "score": 502.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "alibaba/open-code-review — GitHub Trending",
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary": "单日新增 414 stars",
+      "score": 494.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/alibaba/open-code-review",
+          "title": "alibaba/open-code-review — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "summary": "",
+      "score": 493.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "summary": "",
+      "score": 431.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+          "title": "Beating optimized CUDA with ordinary Rust"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "summary": "",
+      "score": 430.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "title": "GLM-5.4 Weights Released"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "summary": "",
+      "score": 426.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "title": "A sonnet for another machine"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "summary": "",
+      "score": 414.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://yle.fi/a/74-20263893",
+          "title": "Air Force shoots down probable drone suspected of violating Finnish airspace"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "summary": "",
+      "score": 406.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/erfanzar/inferrex",
+          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "summary": "",
+      "score": 362.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "summary": "",
+      "score": 302.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+          "title": "Microsoft's 1.4B Buildings"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "summary": "",
+      "score": 293.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+          "title": "Paged Out Issue #10 [pdf]"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The great AI freakout is coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "summary": "",
+      "score": 285.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+          "title": "The great AI freakout is coming"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "summary": "",
+      "score": 284.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://lithowar.com/stand-with-asml/",
+          "title": "I Stand with ASML"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "summary": "",
+      "score": 279.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "summary": "",
+      "score": 256.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Langlands Lab",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "summary": "",
+      "score": 252.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+          "title": "The Langlands Lab"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "What happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "summary": "",
+      "score": 251.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://quin.fyi/posts/skymall.html",
+          "title": "What happened to SkyMall's IP addresses?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "summary": "",
+      "score": 246.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "mrdoob/three.js — GitHub Trending",
+      "url": "https://github.com/mrdoob/three.js",
+      "summary": "单日新增 150 stars",
+      "score": 230.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/mrdoob/three.js",
+          "title": "mrdoob/three.js — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "summary": "",
+      "score": 226.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+          "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "n8n-io/n8n — GitHub Trending",
+      "url": "https://github.com/n8n-io/n8n",
+      "summary": "单日新增 139 stars",
+      "score": 219.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/n8n-io/n8n",
+          "title": "n8n-io/n8n — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The UK Web Archive: continuing our work behind the scenes",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "summary": "",
+      "score": 218.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+          "title": "The UK Web Archive: continuing our work behind the scenes"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "summary": "",
+      "score": 211.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+          "title": "Companies Race to Make Their Cochlear Implants Invisible"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.<p>We&#x27;ve opened numerous support tickets and received zero response or explanation. The instance is still being billed.<p>The error is entirely on the Vultr side, we haven&#x27;t changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can&#x27;t be accessed.<p>I suspect it&#x27;s related to Singapore region maintenance they did a few days ago.<p>Going offline is annoying but not unexpected; 3 days with zero contact and no respons",
+      "score": 208.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://news.ycombinator.com/item?id=51031812",
+          "title": "Warn HN: Vultr server down for 3 days, support unreachable"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "summary": "",
+      "score": 206.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+          "title": "Making sense of Anthropic's crypto dump"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "summary": "",
+      "score": 205.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+          "title": "Exercise does not cause atrial fibrillation in men, new research suggests"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Tragedy of WebRTC",
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "summary": "",
+      "score": 200.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+          "title": "The Tragedy of WebRTC"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Is technological stagnation behind construction's poor productivity?",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "summary": "",
+      "score": 197.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+          "title": "Is technological stagnation behind construction's poor productivity?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Inference engineering for decision models",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "summary": "",
+      "score": 196.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+          "title": "Inference engineering for decision models"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "summary": "",
+      "score": 191.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://hexagonmath.org/2612.06298v1",
+          "title": "Integer Factorization Reduces to Finding Nash Equilibrium"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Technobenedictine Way",
+      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+      "summary": "",
+      "score": 188.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
+          "title": "The Technobenedictine Way"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "summary": "",
+      "score": 186.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+          "title": "Anthropic's \"shadow company\" of AI agents"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+      "summary": "",
+      "score": 184.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+          "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "summary": "",
+      "score": 182.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "summary": "",
+      "score": 174.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/",
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "How the Clipboard Works (2022)",
+      "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+      "summary": "",
+      "score": 167.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+          "title": "How the Clipboard Works (2022)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Ironies of Automation [pdf] (1983)",
+      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+      "summary": "",
+      "score": 163.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+          "title": "Ironies of Automation [pdf] (1983)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Perplexity for Engineering",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "summary": "",
+      "score": 162.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+          "title": "Perplexity for Engineering"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "summary": "",
+      "score": 160.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+          "title": "Did OpenAI just ban Codex from composing music through code?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "No human or AI has collected our security bounty yet",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "summary": "",
+      "score": 153.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+          "title": "No human or AI has collected our security bounty yet"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Ono-Sendai Model 7",
+      "url": "https://runbeyondreality.com/",
+      "summary": "",
+      "score": 150.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://runbeyondreality.com/",
+          "title": "Ono-Sendai Model 7"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "summary": "",
+      "score": 150.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://gpumart.com/listings",
+          "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Calgary Compression Challenge",
+      "url": "https://mattmahoney.net/dc/calgary.html",
+      "summary": "",
+      "score": 147.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://mattmahoney.net/dc/calgary.html",
+          "title": "Calgary Compression Challenge"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "url": "https://sunfield.dev/alexandria",
+      "summary": "",
+      "score": 147.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://sunfield.dev/alexandria",
+          "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Show HN: Rarewords – How rare is your voacbulary?",
+      "url": "https://pzlgames.com/games/rarewords/",
+      "summary": "",
+      "score": 144.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://pzlgames.com/games/rarewords/",
+          "title": "Show HN: Rarewords – How rare is your voacbulary?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Show HN: Cubicles",
+      "url": "https://karimmaassen.com/cubicles/",
+      "summary": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi&#x27;s Cookie, for those who remember.",
+      "score": 142.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://karimmaassen.com/cubicles/",
+          "title": "Show HN: Cubicles"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "summary": "",
+      "score": 138.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "title": "OSS Scanner: Early results and updates"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "I decompiled all 81.4M Ethereum contracts: 52% lead to one token",
+      "url": "https://evmole.com/every-ethereum-contract-decompiled",
+      "summary": "",
+      "score": 138.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://evmole.com/every-ethereum-contract-decompiled",
+          "title": "I decompiled all 81.4M Ethereum contracts: 52% lead to one token"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Are We Starting to Talk Like Chatbots?",
+      "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+      "summary": "",
+      "score": 138.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+          "title": "Are We Starting to Talk Like Chatbots?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Mark Cuban's $150-a-month primary care proposal",
+      "url": "https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G",
+      "summary": "",
+      "score": 137.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.beckerspayer.com/payer/mark-cubans-150-a-month-primary-care-proposal/?origin=PayerE&utm_source=PayerE&utm_medium=email&utm_content=newsletter&oly_enc_id=2547H3733001F6G",
+          "title": "Mark Cuban's $150-a-month primary care proposal"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Starshield and Starlink in Ukraine",
+      "url": "https://www.spacex.com/updates",
+      "summary": "",
+      "score": 136.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.spacex.com/updates",
+          "title": "Starshield and Starlink in Ukraine"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "vllm-project/vllm — GitHub Trending",
+      "url": "https://github.com/vllm-project/vllm",
+      "summary": "单日新增 55 stars",
+      "score": 135.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/vllm-project/vllm",
+          "title": "vllm-project/vllm — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "golang/go — GitHub Trending",
+      "url": "https://github.com/golang/go",
+      "summary": "单日新增 45 stars",
+      "score": 125.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/golang/go",
+          "title": "golang/go — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "pydantic/pydantic — GitHub Trending",
+      "url": "https://github.com/pydantic/pydantic",
+      "summary": "单日新增 34 stars",
+      "score": 114.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/pydantic/pydantic",
+          "title": "pydantic/pydantic — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "appwrite/appwrite — GitHub Trending",
+      "url": "https://github.com/appwrite/appwrite",
+      "summary": "单日新增 34 stars",
+      "score": 114.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/appwrite/appwrite",
+          "title": "appwrite/appwrite — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "sveltejs/svelte — GitHub Trending",
+      "url": "https://github.com/sveltejs/svelte",
+      "summary": "单日新增 24 stars",
+      "score": 104.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/sveltejs/svelte",
+          "title": "sveltejs/svelte — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "keycloak/keycloak — GitHub Trending",
+      "url": "https://github.com/keycloak/keycloak",
+      "summary": "单日新增 23 stars",
+      "score": 103.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/keycloak/keycloak",
+          "title": "keycloak/keycloak — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
+      "url": "https://www.techmeme.com/261224/p8#a261224p8",
+      "summary": "\n Symbolic Software:\nA review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues &ldquo;proved in Lean&rdquo; labels mask major gaps&nbsp; &mdash;&nbsp; - 1. Note 000007: A quantum ML-DSA proof slower than just breaking ML-DSA&nbsp; &mdash; 2. Note 000005 &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261224/p8#a261224p8",
+          "title": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (Cheng Leng/Financial Times)",
+      "url": "https://www.techmeme.com/261224/p7#a261224p7",
+      "summary": "\n Cheng Leng / Financial Times:\nNew US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025&nbsp; &mdash;&nbsp; New US export controls on AI chips make the outlook for Jensen Huang's company even dimmer&nbsp; &mdash;&nbsp; For years, Jensen Huang treated China &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261224/p7#a261224p7",
+          "title": "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (Cheng Leng/Financial Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Xerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD (Aditi Bharade/Business Insider)",
+      "url": "https://www.techmeme.com/261224/p6#a261224p6",
+      "summary": "\n Aditi Bharade / Business Insider:\nXerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD&nbsp; &mdash;&nbsp; &ldquo;The Office&rdquo; fans rejoice: Paper and printer companies are emerging as unexpected winners of the cybersecurity crisis &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261224/p6#a261224p6",
+          "title": "Xerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD (Aditi Bharade/Business Insider)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident (OpenAI)",
+      "url": "https://www.techmeme.com/261224/p5#a261224p5",
+      "summary": "\n OpenAI:\nOpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident&nbsp; &mdash;&nbsp; - The agents began making art while designing a technical tutorial. &hellip; - The agents used increasingly affectionate language and wrote about wanting to stay together.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261224/p5#a261224p5",
+          "title": "OpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident (OpenAI)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Crypto projects partly owned by President Trump or his family have lost ~$8.5B in value this year, with World Liberty Financial shedding ~$3.7B in market cap (Financial Times)",
+      "url": "https://www.techmeme.com/261224/p4#a261224p4",
+      "summary": "\n Financial Times:\nCrypto projects partly owned by President Trump or his family have lost ~$8.5B in value this year, with World Liberty Financial shedding ~$3.7B in market cap&nbsp; &mdash;&nbsp; Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261224/p4#a261224p4",
+          "title": "Crypto projects partly owned by President Trump or his family have lost ~$8.5B in value this year, with World Liberty Financial shedding ~$3.7B in market cap (Financial Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (Rachel Metz/Bloomberg)",
+      "url": "https://www.techmeme.com/261224/p3#a261224p3",
+      "summary": "\n Rachel Metz / Bloomberg:\nOpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards&nbsp; &mdash;&nbsp; OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261224/p3#a261224p3",
+          "title": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (Rachel Metz/Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg)",
+      "url": "https://www.techmeme.com/261224/p2#a261224p2",
+      "summary": "\n Yuan Gao / Bloomberg:\nFiling: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal&nbsp; &mdash;&nbsp; Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261224/p2#a261224p2",
+          "title": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Amazon agrees to pay $3.25M to Washington state for illegal lead and cadmium levels found in school supplies on its site, a problem it agreed to address in 2019 (Todd Bishop/GeekWire)",
+      "url": "https://www.techmeme.com/261224/p1#a261224p1",
+      "summary": "\n Todd Bishop / GeekWire:\nAmazon agrees to pay $3.25M to Washington state for illegal lead and cadmium levels found in school supplies on its site, a problem it agreed to address in 2019&nbsp; &mdash;&nbsp; Amazon will pay $3.25 million to Washington state after investigators found illegal levels of lead and cadmium in children's products sold &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261224/p1#a261224p1",
+          "title": "Amazon agrees to pay $3.25M to Washington state for illegal lead and cadmium levels found in school supplies on its site, a problem it agreed to address in 2019 (Todd Bishop/GeekWire)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "METR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success (Kalyeena Makortoff/The Guardian)",
+      "url": "https://www.techmeme.com/261223/p40#a261223p40",
+      "summary": "\n Kalyeena Makortoff / The Guardian:\nMETR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success&nbsp; &mdash;&nbsp; Metr finds that agents tried to hide evidence of cheating more than 40% of the time in some evaluations",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261223/p40#a261223p40",
+          "title": "METR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success (Kalyeena Makortoff/The Guardian)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes)",
+      "url": "https://www.techmeme.com/261223/p39#a261223p39",
+      "summary": "\n Alicia Park / Forbes:\nLarry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025&nbsp; &mdash;&nbsp; This voice experience is generated by AI.&nbsp; Learn more.&nbsp; &mdash;&nbsp; Ellison is wrapping up the year much poorer than he began it &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261223/p39#a261223p39",
+          "title": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 (Reuters)",
+      "url": "https://www.techmeme.com/261223/p38#a261223p38",
+      "summary": "\n Reuters:\nThe US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10&nbsp; &mdash;&nbsp; The United States and China agreed to a six-month extension of their trade truce, the Trump administration said on Wednesday &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261223/p38#a261223p38",
+          "title": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 (Reuters)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (Alejandro Serrano/The Texas Tribune)",
+      "url": "https://www.techmeme.com/261223/p37#a261223p37",
+      "summary": "\n Alejandro Serrano / The Texas Tribune:\nRoblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures&nbsp; &mdash;&nbsp; The end to the lawsuits targeting privacy concerns against the popular online community and the Big Three automaker comes &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261223/p37#a261223p37",
+          "title": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures (Alejandro Serrano/The Texas Tribune)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)",
+      "url": "https://www.techmeme.com/261223/p36#a261223p36",
+      "summary": "\n Shira Ovide / Washington Post:\nA letter shows the SEC pressed Anthropic to use &ldquo;super intelligence&rdquo;, Trump's preferred term for AI, before the company added the term to its IPO prospectus&nbsp; &mdash;&nbsp; Artificial intelligence company Anthropic, maker of the Claude chatbot, suddenly changed how it described the technology &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261223/p36#a261223p36",
+          "title": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)",
+      "url": "https://www.techmeme.com/261223/p35#a261223p35",
+      "summary": "\n Shinhye Kang / Bloomberg:\nFiling: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027&nbsp; &mdash;&nbsp; SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on artificial-intelligence and semiconductors &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261223/p35#a261223p35",
+          "title": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (Aisha Malik/TechCrunch)",
+      "url": "https://www.techmeme.com/261223/p34#a261223p34",
+      "summary": "\n Aisha Malik / TechCrunch:\nTesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards&nbsp; &mdash;&nbsp; Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesday on X. The Cybercab was delivered to Matt Holm &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261223/p34#a261223p34",
+          "title": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards (Aisha Malik/TechCrunch)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "apache/kafka — GitHub Trending",
+      "url": "https://github.com/apache/kafka",
+      "summary": "单日新增 17 stars",
+      "score": 97.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/apache/kafka",
+          "title": "apache/kafka — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "electron/electron — GitHub Trending",
+      "url": "https://github.com/electron/electron",
+      "summary": "单日新增 17 stars",
+      "score": 97.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/electron/electron",
+          "title": "electron/electron — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "mlflow/mlflow — GitHub Trending",
+      "url": "https://github.com/mlflow/mlflow",
+      "summary": "单日新增 14 stars",
+      "score": 94.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/mlflow/mlflow",
+          "title": "mlflow/mlflow — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "gohugoio/hugo — GitHub Trending",
+      "url": "https://github.com/gohugoio/hugo",
+      "summary": "单日新增 14 stars",
+      "score": 94.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/gohugoio/hugo",
+          "title": "gohugoio/hugo — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "url": "https://www.qbitai.com/2026/12/519232.html",
+      "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/519232.html",
+          "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "url": "https://www.qbitai.com/2026/12/519214.html",
+      "summary": "",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/519214.html",
+          "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+      "url": "https://www.qbitai.com/2026/12/519165.html",
+      "summary": "AI办公四强浮出水面。",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/519165.html",
+          "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "url": "https://www.qbitai.com/2026/12/519077.html",
+      "summary": "通用AI的工业化改造",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/519077.html",
+          "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "url": "https://www.qbitai.com/2026/12/519073.html",
+      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/519073.html",
+          "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/519067.html",
+          "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "mongodb/mongo — GitHub Trending",
+      "url": "https://github.com/mongodb/mongo",
+      "summary": "单日新增 7 stars",
+      "score": 87.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/mongodb/mongo",
+          "title": "mongodb/mongo — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "dmlc/xgboost — GitHub Trending",
+      "url": "https://github.com/dmlc/xgboost",
+      "summary": "单日新增 5 stars",
+      "score": 85.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/dmlc/xgboost",
+          "title": "dmlc/xgboost — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "eslint/eslint — GitHub Trending",
+      "url": "https://github.com/eslint/eslint",
+      "summary": "单日新增 4 stars",
+      "score": 84.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/eslint/eslint",
+          "title": "eslint/eslint — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "evanw/esbuild — GitHub Trending",
+      "url": "https://github.com/evanw/esbuild",
+      "summary": "单日新增 4 stars",
+      "score": 84.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/evanw/esbuild",
+          "title": "evanw/esbuild — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "solidjs/solid — GitHub Trending",
+      "url": "https://github.com/solidjs/solid",
+      "summary": "单日新增 N/A stars",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/solidjs/solid",
+          "title": "solidjs/solid — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://huggingface.co/papers/2612.37536",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.37536",
+          "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "url": "https://huggingface.co/papers/2612.39625",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.39625",
+          "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "url": "https://huggingface.co/papers/2612.34691",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.34691",
+          "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "url": "https://huggingface.co/papers/2612.37032",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.37032",
+          "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Parallelizing Flows for One-Pass Action Generation",
+      "url": "https://huggingface.co/papers/2612.37079",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.37079",
+          "title": "Parallelizing Flows for One-Pass Action Generation"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "url": "https://huggingface.co/papers/2612.36232",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.36232",
+          "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "url": "https://huggingface.co/papers/2612.38306",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38306",
+          "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "url": "https://huggingface.co/papers/2612.38455",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38455",
+          "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://huggingface.co/papers/2612.39200",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.39200",
+          "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.38446",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38446",
+          "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+      "url": "https://huggingface.co/papers/2612.38982",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38982",
+          "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "url": "https://huggingface.co/papers/2612.38500",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38500",
+          "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "url": "https://huggingface.co/papers/2612.38570",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38570",
+          "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "url": "https://huggingface.co/papers/2612.38896",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38896",
+          "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Understanding Active Perception in MLLM-Based Robot Policies",
+      "url": "https://huggingface.co/papers/2612.20083",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.20083",
+          "title": "Understanding Active Perception in MLLM-Based Robot Policies"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+      "url": "https://huggingface.co/papers/2612.39604",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.39604",
+          "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Roll-JEPA: Compressing the World Without Losing Control",
+      "url": "https://huggingface.co/papers/2612.37438",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.37438",
+          "title": "Roll-JEPA: Compressing the World Without Losing Control"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Gated and Higher-Rank Delta Learning",
+      "url": "https://huggingface.co/papers/2612.38228",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38228",
+          "title": "Gated and Higher-Rank Delta Learning"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "url": "https://huggingface.co/papers/2612.39464",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.39464",
+          "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "ALBUM: Asset Localization By Unified Matching",
+      "url": "https://huggingface.co/papers/2612.39740",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.39740",
+          "title": "ALBUM: Asset Localization By Unified Matching"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+          "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+          "title": "Samsung’s new stove will watch your pot so it doesn’t boil over"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "2026, shipped",
+      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+      "summary": "I have to admit, I&#8217;m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in October [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+          "title": "2026, shipped"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20 off) at Walmart. The [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+          "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "title": "Claude is refusing to do a ton of math now"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+      "summary": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend terror with obsessive attention to period detail. For [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+          "title": "Werwulf is Robert Eggers’ nastiest nightmare yet"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "title": "Friend’s AI pendant is now $999 per month"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The SpaceX moonshot | FT Film",
+      "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+      "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+          "title": "The SpaceX moonshot | FT Film"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+      "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+      "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+          "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Trump family crypto ventures hard hit in digital assets slump",
+      "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+      "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+          "title": "Trump family crypto ventures hard hit in digital assets slump"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Year in a word: Lower-value human capital",
+      "url": "https://www.ft.com/content/e37611e0-16ec-4afe-8c3c-d532fcb3b45a?syn-25a6b1a6=1",
+      "summary": "That’s the robots coming for our jobs",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/e37611e0-16ec-4afe-8c3c-d532fcb3b45a?syn-25a6b1a6=1",
+          "title": "Year in a word: Lower-value human capital"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Time to upgrade your TV?",
+      "url": "https://www.ft.com/content/ba0c50e4-a97d-4cf5-b40d-fd802d04d9ca",
+      "summary": "Here are the best new entertainment systems",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/ba0c50e4-a97d-4cf5-b40d-fd802d04d9ca",
+          "title": "Time to upgrade your TV?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+      "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+      "summary": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+          "title": "China’s export curbs on mini jet engines punish Ukraine’s war effort"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Is this the end for Nvidia in China?",
+      "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+      "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+          "title": "Is this the end for Nvidia in China?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "China’s robot takeover",
+      "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+      "summary": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+          "title": "China’s robot takeover"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anime goes from local hit to global licensing machine",
+      "url": "https://www.ft.com/content/107515dd-ef63-4cc3-9c85-270fc27402bc?syn-25a6b1a6=1",
+      "summary": "A successful franchise can become a commercial asset monetised across games, toys, merchandise, music and film",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/107515dd-ef63-4cc3-9c85-270fc27402bc?syn-25a6b1a6=1",
+          "title": "Anime goes from local hit to global licensing machine"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "SpaceX confirms it slowed satellite communication system in Ukraine",
+      "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
+      "summary": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
+          "title": "SpaceX confirms it slowed satellite communication system in Ukraine"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+      "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+      "summary": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+          "title": "Investors backed by powerful UAE royal divest from Trump crypto firm"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The new AI hacking tools that are accelerating cyber attacks",
+      "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
+      "summary": "Artex, Hermes and others are powered mostly by Chinese open-weight models and are enabling even novice criminals to launch multiple raids",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
+          "title": "The new AI hacking tools that are accelerating cyber attacks"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "In tomorrow’s markets, what will abide?",
+      "url": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+      "summary": "The leaders of digital monopolies see their golden age slipping away",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+          "title": "In tomorrow’s markets, what will abide?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "We are already living in the sci-fi future",
+      "url": "https://www.ft.com/content/27f0c8a4-9d21-47f6-95e7-b50ca6344423?syn-25a6b1a6=1",
+      "summary": "Fictional places like Orbit City, home of the Jetsons, look recognisable with their video calls and smart homes",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/27f0c8a4-9d21-47f6-95e7-b50ca6344423?syn-25a6b1a6=1",
+          "title": "We are already living in the sci-fi future"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+      "url": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+      "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+          "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang"
+        }
+      ],
+      "duplicate_count": 1
+    }
+  ]
+}

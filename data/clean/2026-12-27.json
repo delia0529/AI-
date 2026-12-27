@@ -1,0 +1,1310 @@
+{
+  "date": "2026-12-27",
+  "method": "tfidf-fallback",
+  "threshold": 0.52,
+  "raw_count": 93,
+  "clusters": [
+    {
+      "headline": "kalil0321/reverse-api-engineer — GitHub Trending",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "summary": "单日新增 1,380 stars",
+      "score": 1460.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "title": "kalil0321/reverse-api-engineer — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "nextlevelbuilder/ui-ux-pro-max-skill — GitHub Trending",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "单日新增 1,299 stars",
+      "score": 1379.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Thysrael/Horizon — GitHub Trending",
+      "url": "https://github.com/Thysrael/Horizon",
+      "summary": "单日新增 1,276 stars",
+      "score": 1356.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/Thysrael/Horizon",
+          "title": "Thysrael/Horizon — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "",
+      "score": 1042.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "thesysdev/openui — GitHub Trending",
+      "url": "https://github.com/thesysdev/openui",
+      "summary": "单日新增 938 stars",
+      "score": 1018.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/thesysdev/openui",
+          "title": "thesysdev/openui — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "RxinnotRstar/Rxinns-video-museum — GitHub Trending",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "summary": "单日新增 930 stars",
+      "score": 1010.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+          "title": "RxinnotRstar/Rxinns-video-museum — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "future-agi/future-agi — GitHub Trending",
+      "url": "https://github.com/future-agi/future-agi",
+      "summary": "单日新增 906 stars",
+      "score": 986.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/future-agi/future-agi",
+          "title": "future-agi/future-agi — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "google-gemini/demolab — GitHub Trending",
+      "url": "https://github.com/google-gemini/demolab",
+      "summary": "单日新增 740 stars",
+      "score": 820.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/google-gemini/demolab",
+          "title": "google-gemini/demolab — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "summary": "",
+      "score": 662.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+          "title": "If using Opus 5.6, check your projects and skills with a different provider"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "0x0funky/agent-sprite-forge — GitHub Trending",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "单日新增 512 stars",
+      "score": 592.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "title": "0x0funky/agent-sprite-forge — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "alibaba/open-code-review — GitHub Trending",
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary": "单日新增 433 stars",
+      "score": 513.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/alibaba/open-code-review",
+          "title": "alibaba/open-code-review — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "summary": "",
+      "score": 448.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+          "title": "The bitter lesson of biology: Compute doesn’t always win"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "summary": "",
+      "score": 438.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://namios.dev/#",
+          "title": "Simpler, Faster, Alternative to Nix"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "summary": "",
+      "score": 404.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+          "title": "Lost our home in Georgia to eminent domain for a data center"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "summary": "",
+      "score": 344.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "anthropics/claude-code-action — GitHub Trending",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "summary": "单日新增 253 stars",
+      "score": 333.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "title": "anthropics/claude-code-action — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!<p>Would anyone recommend another solution?",
+      "score": 329.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+          "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "summary": "",
+      "score": 320.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "google/or-tools — GitHub Trending",
+      "url": "https://github.com/google/or-tools",
+      "summary": "单日新增 207 stars",
+      "score": 287.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/google/or-tools",
+          "title": "google/or-tools — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "summary": "",
+      "score": 282.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "summary": "",
+      "score": 270.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "title": "Proxmox VE flaw lets container console users run commands as root on the host"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "meta/astryx — GitHub Trending",
+      "url": "https://github.com/meta/astryx",
+      "summary": "单日新增 183 stars",
+      "score": 263.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/meta/astryx",
+          "title": "meta/astryx — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "summary": "",
+      "score": 262.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://ukpirateradio.co.uk/",
+          "title": "UK Pirate Radio – Archive of British pirate radio stations"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "summary": "",
+      "score": 252.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+          "title": "Media maker Maxell cheers 47% boom in CD and DVD sales"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "London's facial recognition cameras blur the lines between security and privacy",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "summary": "",
+      "score": 246.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+          "title": "London's facial recognition cameras blur the lines between security and privacy"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "summary": "",
+      "score": 239.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+          "title": "Is buffer overflow detection already clean in Qwen3-32B?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "agegr/pi-web — GitHub Trending",
+      "url": "https://github.com/agegr/pi-web",
+      "summary": "单日新增 157 stars",
+      "score": 237.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/agegr/pi-web",
+          "title": "agegr/pi-web — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "summary": "",
+      "score": 227.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://rysana.com/ftlc",
+          "title": "C/C++: Faster Than Light Compiler"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "summary": "",
+      "score": 209.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "title": "US bill would require identity checks to download certain AI models"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "summary": "",
+      "score": 199.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://obsidian.md/2026/",
+          "title": "State of Obsidian 2026"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Global Blackboard service outage due to security incident",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "summary": "",
+      "score": 198.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+          "title": "Global Blackboard service outage due to security incident"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "summary": "",
+      "score": 198.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://status.gem.com",
+          "title": "We are investigating a security incident affecting the Gem platform"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "US warship spotted off Cuba as fears of military strike mount",
+      "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+      "summary": "",
+      "score": 189.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+          "title": "US warship spotted off Cuba as fears of military strike mount"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Logic Theorist",
+      "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
+      "summary": "",
+      "score": 188.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
+          "title": "Logic Theorist"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "summary": "",
+      "score": 187.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+          "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Moonotype: A font that runs Lua",
+      "url": "https://moonotype.jross.dev/",
+      "summary": "",
+      "score": 187.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://moonotype.jross.dev/",
+          "title": "Moonotype: A font that runs Lua"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "My blog does not have DNSSEC any more",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "summary": "",
+      "score": 181.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+          "title": "My blog does not have DNSSEC any more"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A Year of GrapheneOS",
+      "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+      "summary": "",
+      "score": 180.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+          "title": "A Year of GrapheneOS"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "summary": "",
+      "score": 177.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+          "title": "Glibc cbrt is not monotonic"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "summary": "",
+      "score": 176.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+          "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Embrace the suck",
+      "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
+      "summary": "",
+      "score": 168.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
+          "title": "Embrace the suck"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "url": "https://osaidefense.org/",
+      "summary": "",
+      "score": 158.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://osaidefense.org/",
+          "title": "OSAI Defense: AI You Control, Not AI That Controls You"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "summary": "",
+      "score": 158.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+          "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "sergebulaev/linkedin-skills — GitHub Trending",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "summary": "单日新增 71 stars",
+      "score": 151.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "title": "sergebulaev/linkedin-skills — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "opendatalab/MinerU — GitHub Trending",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "单日新增 71 stars",
+      "score": 151.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/opendatalab/MinerU",
+          "title": "opendatalab/MinerU — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "summary": "If we&#x27;re trying to achieve omnimodal ASI, how would it know what smells are in a room?<p>Would a future model have an &quot;e-nose&quot; device? Are there any people who are working on this type of technology?",
+      "score": 149.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://news.ycombinator.com/item?id=51069669",
+          "title": "Ask HN: How Would AI Smell?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Reflections on Gandhi (1949)",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+      "summary": "",
+      "score": 148.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+          "title": "Reflections on Gandhi (1949)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Art of the Holzhausen",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "summary": "",
+      "score": 144.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+          "title": "The Art of the Holzhausen"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "summary": "",
+      "score": 141.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://dither-lang.netlify.app/",
+          "title": "Dither is a programming language for creative coding"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "summary": "",
+      "score": 140.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+          "title": "Offline 2026 IRS Schedule C bank CSV categorizer"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Show HN: An ESP32 Car Gauge",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "summary": "",
+      "score": 139.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/zhengnanli/round-gauge",
+          "title": "Show HN: An ESP32 Car Gauge"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "summary": "",
+      "score": 134.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+          "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "How BART (Balanced Routing Tables) works",
+      "url": "https://gaissmai.github.io/bart/",
+      "summary": "",
+      "score": 131.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://gaissmai.github.io/bart/",
+          "title": "How BART (Balanced Routing Tables) works"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
+      "url": "https://www.techmeme.com/261227/p6#a261227p6",
+      "summary": "\n Dylan Freedman / New York Times:\nA look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release&nbsp; &mdash;&nbsp; Puzzle games created by A.I. researcher Fran&ccedil;ois Chollet, collectively called ARC-AGI-3, designed to test the problem-solving skills of A.I. agents.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261227/p6#a261227p6",
+          "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+      "url": "https://www.techmeme.com/261227/p5#a261227p5",
+      "summary": "\n Bloomberg:\nCaixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan&nbsp; &mdash;&nbsp; Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261227/p5#a261227p5",
+          "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (Mike Masnick/Techdirt)",
+      "url": "https://www.techmeme.com/261227/p4#a261227p4",
+      "summary": " Mike Masnick / Techdirt:\nUSPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents&nbsp; &mdash;&nbsp; Over the past couple years we've been covering how the Trump US Patent and Trademark Office (USPTO), a part of the Commerce Department &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261227/p4#a261227p4",
+          "title": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (Mike Masnick/Techdirt)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (Ben Weiss/Bloomberg)",
+      "url": "https://www.techmeme.com/261227/p3#a261227p3",
+      "summary": "\n Ben Weiss / Bloomberg:\nCircle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain&nbsp; &mdash;&nbsp; Stablecoin issuer Circle Internet Group Inc. is committing $300 million to a partnership with Variational Research that will bring &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261227/p3#a261227p3",
+          "title": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (Ben Weiss/Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (Harry Dempsey/Financial Times)",
+      "url": "https://www.techmeme.com/261227/p2#a261227p2",
+      "summary": "\n Harry Dempsey / Financial Times:\nKawasaki Heavy Industries' CEO calls humanoids &ldquo;almost meaningless&rdquo; in mass production tasks, arguing general-purpose robots cannot beat specialized hardware&nbsp; &mdash;&nbsp; Robots' ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261227/p2#a261227p2",
+          "title": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (Harry Dempsey/Financial Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)",
+      "url": "https://www.techmeme.com/261227/p1#a261227p1",
+      "summary": "\n Bloomberg:\nSK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies&nbsp; &mdash;&nbsp; SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261227/p1#a261227p1",
+          "title": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p10#a261226p10",
+      "summary": "\n Christine Murray / Financial Times:\nA look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports&nbsp; &mdash;&nbsp; US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261226/p10#a261226p10",
+          "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+      "url": "https://www.techmeme.com/261226/p9#a261226p9",
+      "summary": "\n Steven Troughton-Smith / High Caffeine Content:\nAI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry&nbsp; &mdash;&nbsp; Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261226/p9#a261226p9",
+          "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p8#a261226p8",
+      "summary": "\n Cristina Criddle / Financial Times:\nSmall businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated&nbsp; &mdash;&nbsp; Surveys show more are using generative AI tools for promotional materials &mdash; but customers increasingly do not like it",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261226/p8#a261226p8",
+          "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "url": "https://www.techmeme.com/261226/p7#a261226p7",
+      "summary": "\n Ian Sample / The Guardian:\nStudy: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back&nbsp; &mdash;&nbsp; Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261226/p7#a261226p7",
+          "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "url": "https://www.techmeme.com/261226/p6#a261226p6",
+      "summary": "\n Parmy Olson / Bloomberg:\nAn interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more&nbsp; &mdash;&nbsp; For a dismal reminder of our moral shortcomings, look no further than how humans treat animals destined for our dinner plates.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261226/p6#a261226p6",
+          "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261226/p5#a261226p5",
+      "summary": "\n Wall Street Journal:\nA look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US&nbsp; &mdash;&nbsp; Cyber fraud schemes have surpassed other illicit markets such as the trade in narcotics&nbsp; &mdash;&nbsp; It is the flirty message popping up on your phone.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261226/p5#a261226p5",
+          "title": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41450",
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41291",
+          "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "url": "https://huggingface.co/papers/2612.32186",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.32186",
+          "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Omni-Agent: Harnessing Agents for Any Modality",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.35524",
+          "title": "Omni-Agent: Harnessing Agents for Any Modality"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.31967",
+          "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "url": "https://huggingface.co/papers/2612.39353",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.39353",
+          "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "url": "https://huggingface.co/papers/2612.39578",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.39578",
+          "title": "WorldVerse: Any Views To Compose, One World To Traverse"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41368",
+          "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41443",
+          "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "url": "https://huggingface.co/papers/2612.38897",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38897",
+          "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "MoRA-World: A World Robots Can Practice In",
+      "url": "https://huggingface.co/papers/2612.40964",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.40964",
+          "title": "MoRA-World: A World Robots Can Practice In"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+      "url": "https://huggingface.co/papers/2612.41441",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41441",
+          "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://huggingface.co/papers/2612.41454",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41454",
+          "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Nesterov Policy Optimization",
+      "url": "https://huggingface.co/papers/2612.41057",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41057",
+          "title": "Nesterov Policy Optimization"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "url": "https://huggingface.co/papers/2612.40502",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.40502",
+          "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "url": "https://huggingface.co/papers/2612.38130",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38130",
+          "title": "Adaptive Gradient Descent Breaks the Silver Rate"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://huggingface.co/papers/2612.41432",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41432",
+          "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "url": "https://huggingface.co/papers/2612.41332",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41332",
+          "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "url": "https://huggingface.co/papers/2612.40097",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.40097",
+          "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+      "url": "https://huggingface.co/papers/2612.32047",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.32047",
+          "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "title": "One company says Congress just gave it a green light for deep-sea mining"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "title": "Europe finally builds world-class EVs — but will Americans pay the price?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
+      "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+      "summary": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+          "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "EU refuses to surrender frontier AI race to US and China",
+      "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+      "summary": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+          "title": "EU refuses to surrender frontier AI race to US and China"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Forget humanoids for routine factory work, says Japanese robotics boss",
+      "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+      "summary": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+          "title": "Forget humanoids for routine factory work, says Japanese robotics boss"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The evolution of music mogul Lyor Cohen",
+      "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
+      "summary": "Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
+          "title": "The evolution of music mogul Lyor Cohen"
+        }
+      ],
+      "duplicate_count": 1
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-29",
+  "issue": "No.103",
+  "weekday": "周二",
+  "generated_at": "2026-12-29 08:15 CST",
+  "window": "2026-12-29 00:00 → 24:00 UTC",
+  "headline": "补录 · 2026-12-29 当日可回溯条目",
+  "deck": "本期为断更补录，数据源仅限 Hacker News 历史条目与 Hugging Face 当日论文归档（GitHub Trending 与 RSS 源无历史接口，无法回溯）。共 6 条，只记录条目与热度，不含深度解读，可信度低于常规期次。",
+  "stats": {
+    "sources": 2,
+    "raw": 8,
+    "items": 6,
+    "clusters": 6,
+    "dedupe_rate": "—"
+  },
+  "backfill": true,
+  "backfill_note": "补录期 · 数据源有限（HN 历史 + HF 论文），仅供参考",
+  "modules": [
+    {
+      "id": "frontier",
+      "index": "04",
+      "name": "前沿模型与落地产品",
+      "en": "FRONTIER & PRODUCT",
+      "note": "补录期：仅收录当日可回溯条目，未做深度整合。",
+      "watchlist": [],
+      "items": [
+        {
+          "title": "Removing a fraud prevention test from Claude",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-29 的当日条目：Removing a fraud prevention test from Claude。讨论热度 479 分、330 条评论；出处 support.claude.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 479 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "support.claude.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Removing a fraud prevention test from Cl",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+            }
+          ]
+        },
+        {
+          "title": "Every \"rogue AI\" incident was prompted to go rogue",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-29 的当日条目：Every \"rogue AI\" incident was prompted to go rogue。讨论热度 287 分、143 条评论；出处 emeraldbook.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 287 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "emeraldbook.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Every \"rogue AI\" incident was prompted t",
+              "url": "https://emeraldbook.org/news/dec-2526-2/"
+            }
+          ]
+        },
+        {
+          "title": "Humane",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-29 的当日条目：Humane。讨论热度 191 分、74 条评论；出处 yanirnulman.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 191 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "yanirnulman.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Humane",
+              "url": "https://www.yanirnulman.com/humane"
+            }
+          ]
+        },
+        {
+          "title": "OpenRouter for Uncensored Models",
+          "category": "模型与 Agent 技术",
+          "priority": "high",
+          "facts": "Hacker News 2026-12-29 的当日条目：OpenRouter for Uncensored Models。讨论热度 190 分、86 条评论；出处 openuncensored.com。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 190 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "openuncensored.com"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · OpenRouter for Uncensored Models",
+              "url": "https://openuncensored.com"
+            }
+          ]
+        },
+        {
+          "title": "AI is making everything sound the same",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-29 的当日条目：AI is making everything sound the same。讨论热度 112 分、63 条评论；出处 thereader.mitpress.mit.edu。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 112 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "thereader.mitpress.mit.edu"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · AI is making everything sound the same",
+              "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"
+            }
+          ]
+        },
+        {
+          "title": "Springer Nature websites offline for days after cyberattack",
+          "category": "模型与 Agent 技术",
+          "priority": "mid",
+          "facts": "Hacker News 2026-12-29 的当日条目：Springer Nature websites offline for days after cyberattack。讨论热度 82 分、43 条评论；出处 science.org。",
+          "insight": "该条属于模型与 Agent 技术方向，当日获得 82 分讨论。补录期仅收录条目与热度，未做二次解读，结论请以原文为准。",
+          "entities": [
+            "science.org"
+          ],
+          "tags": [
+            "#补录",
+            "#模型架构"
+          ],
+          "sources": [
+            {
+              "name": "Hacker News · Springer Nature websites offline for day",
+              "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

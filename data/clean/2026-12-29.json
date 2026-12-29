@@ -1,0 +1,1502 @@
+{
+  "date": "2026-12-29",
+  "method": "tfidf-fallback",
+  "threshold": 0.52,
+  "raw_count": 108,
+  "clusters": [
+    {
+      "headline": "Panniantong/Agent-Reach — GitHub Trending",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "summary": "单日新增 2,232 stars",
+      "score": 2312.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "title": "Panniantong/Agent-Reach — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "summary": "",
+      "score": 2060.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "title": "Anthropic is stealing researchers' work and banning their accounts?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Thysrael/Horizon — GitHub Trending",
+      "url": "https://github.com/Thysrael/Horizon",
+      "summary": "单日新增 1,853 stars",
+      "score": 1933.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/Thysrael/Horizon",
+          "title": "Thysrael/Horizon — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "summary": "",
+      "score": 1711.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://de-claude.net/",
+          "title": "Time to DeClaude"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "BitterSecurity/Decepticon — GitHub Trending",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "单日新增 1,546 stars",
+      "score": 1626.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "title": "BitterSecurity/Decepticon — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "0x0funky/agent-sprite-forge — GitHub Trending",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "单日新增 1,492 stars",
+      "score": 1572.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "title": "0x0funky/agent-sprite-forge — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "opendatalab/MinerU — GitHub Trending",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "单日新增 1,071 stars",
+      "score": 1151.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/opendatalab/MinerU",
+          "title": "opendatalab/MinerU — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "summary": "",
+      "score": 1007.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "title": "Check if Claude Desktop's hidden device check ran on your computer"
+        },
+        {
+          "name": "hn",
+          "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+          "title": "Claude Desktop ran hidden system checks on users' PCs"
+        }
+      ],
+      "duplicate_count": 2
+    },
+    {
+      "headline": "lusor-ai/lusor — GitHub Trending",
+      "url": "https://github.com/lusor-ai/lusor",
+      "summary": "单日新增 920 stars",
+      "score": 1000.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/lusor-ai/lusor",
+          "title": "lusor-ai/lusor — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "sergebulaev/linkedin-skills — GitHub Trending",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "summary": "单日新增 910 stars",
+      "score": 990.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "title": "sergebulaev/linkedin-skills — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "thisnick/agent-wechat — GitHub Trending",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "summary": "单日新增 841 stars",
+      "score": 921.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "title": "thisnick/agent-wechat — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "summary": "",
+      "score": 887.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/fournarin/claymation",
+          "title": "Claymation with Three.js"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "summary": "",
+      "score": 855.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+          "title": "Linux man-pages are no longer maintained due to lack of funding"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "NVIDIA/warp — GitHub Trending",
+      "url": "https://github.com/NVIDIA/warp",
+      "summary": "单日新增 680 stars",
+      "score": 760.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/NVIDIA/warp",
+          "title": "NVIDIA/warp — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "google/or-tools — GitHub Trending",
+      "url": "https://github.com/google/or-tools",
+      "summary": "单日新增 605 stars",
+      "score": 685.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/google/or-tools",
+          "title": "google/or-tools — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "summary": "",
+      "score": 641.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.openssh.org/releasenotes.html",
+          "title": "OpenSSH 10.7"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "summary": "",
+      "score": 635.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise",
+          "title": "Major breach of Ansible's official registry"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "summary": "",
+      "score": 623.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "title": "The Mind of a DeepSeek Engineer"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "yushui2022/Moltskin-Browser — GitHub Trending",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "summary": "单日新增 532 stars",
+      "score": 612.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "title": "yushui2022/Moltskin-Browser — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "summary": "",
+      "score": 579.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://edison-land.github.io/fraude/?lang=en",
+          "title": "Fraude – Anthropic Wall of Shame"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "summary": "",
+      "score": 567.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "title": "Removing a fraud prevention test from Claude"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "summary": "",
+      "score": 554.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://ivysly.com/blog/i-give-up-on-games",
+          "title": "I Give Up on Games"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "summary": "",
+      "score": 522.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+          "title": "What will enter the public domain in 2027?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "summary": "",
+      "score": 498.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "summary": "",
+      "score": 478.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://somebodygpt.com/",
+          "title": "SomebodyGPT – Humans Replace AI"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "summary": "<a href=\"https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal\" rel=\"nofollow\">https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-th...</a>",
+      "score": 399.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Geoffrey Hinton wants open weights banned",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "summary": "",
+      "score": 389.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "title": "Geoffrey Hinton wants open weights banned"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "summary": "",
+      "score": 377.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://emeraldbook.org/news/dec-2526-2/",
+          "title": "Every \"rogue AI\" incident was prompted to go rogue"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Magic the Gathering and D&D staff have unionized",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+      "summary": "",
+      "score": 373.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+          "title": "Magic the Gathering and D&D staff have unionized"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "summary": "",
+      "score": 346.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.qbasically.com/",
+          "title": "QBasically"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "summary": "",
+      "score": 323.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.nethack.org/common/index.html",
+          "title": "NetHack 5.0.1"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "summary": "",
+      "score": 296.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "title": "FastAPI now supports MCP (powered by FastMCP)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "summary": "",
+      "score": 288.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+          "title": "The recovery of the Morris Worm's original source code, after 38 years"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "summary": "",
+      "score": 281.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.yanirnulman.com/humane",
+          "title": "Humane"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "summary": "",
+      "score": 280.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://openuncensored.com",
+          "title": "OpenRouter for Uncensored Models"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "summary": "",
+      "score": 273.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+          "title": "Insecure RSA Keys in China's Passport-Issuing Certificates"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Mosquito biting preferences at a large music festival",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "summary": "",
+      "score": 269.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+          "title": "Mosquito biting preferences at a large music festival"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "summary": "",
+      "score": 266.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.petervijeh.com/projects/cuba-strike",
+          "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "summary": "",
+      "score": 253.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "title": "Mistral AI discloses breach, asks users to rotate credentials"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "summary": "",
+      "score": 216.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+          "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Old cRPGs on a Cheap Plastic Handheld",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "summary": "",
+      "score": 213.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://max.engineer/miyoo-flip-crpgs",
+          "title": "Old cRPGs on a Cheap Plastic Handheld"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AI is making everything sound the same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "summary": "",
+      "score": 202.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+          "title": "AI is making everything sound the same"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Chemical from car tires might disrupt human brain cells and promote dementia",
+      "url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+      "summary": "",
+      "score": 199.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+          "title": "Chemical from car tires might disrupt human brain cells and promote dementia"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "summary": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals&#x2F;drums&#x2F;bass&#x2F;other instruments inside of it.<p>Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now.<p>Stem Fission achieves a new state-of-the-art result on the MUSDB18-HQ benchmark. But the result I&#x27;m personally most excited abou",
+      "score": 196.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/facebookresearch/stem-fission",
+          "title": "Show HN: Stem Fission, a new music source separation model"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Dozens of new Polymarket accounts won well-timed bets on us attacking Cuba",
+      "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
+      "summary": "",
+      "score": 190.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
+          "title": "Dozens of new Polymarket accounts won well-timed bets on us attacking Cuba"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Tell HN: Read more \"noob\" stories and comments",
+      "url": "https://news.ycombinator.com/item?id=51093184",
+      "summary": "Sometimes submissions from new accounts are more interesting than from old accounts. There&#x27;s a trick to view them.<p>Stories from new accounts (&quot;<i>noobs</i>&quot;):<p>https:&#x2F;&#x2F;news.ycombinator.com&#x2F;noobstories<p>Comments from new accounts:<p>https:&#x2F;&#x2F;news.ycombinator.com&#x2F;noobcomments",
+      "score": 175.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://news.ycombinator.com/item?id=51093184",
+          "title": "Tell HN: Read more \"noob\" stories and comments"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Springer Nature websites offline for days after cyberattack",
+      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+      "summary": "",
+      "score": 172.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+          "title": "Springer Nature websites offline for days after cyberattack"
+        },
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "title": "Springer Nature’s websites have been offline for days after a cyberattack"
+        }
+      ],
+      "duplicate_count": 2
+    },
+    {
+      "headline": "Why is everyone excited to be unemployed?",
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "summary": "",
+      "score": 172.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://foal.neocities.org/post/llm_programming",
+          "title": "Why is everyone excited to be unemployed?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Beyond the Git bottleneck: scaling Git on any server",
+      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "summary": "",
+      "score": 167.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+          "title": "Beyond the Git bottleneck: scaling Git on any server"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "summary": "",
+      "score": 166.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://inference.coop/",
+          "title": "Inference Cooperative"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "summary": "",
+      "score": 164.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+          "title": "American companies must protect 'open-weight' AI from regulatory capture"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The CIA’s covert playbook in Cuba: An “AMTRUNK” precedent",
+      "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+      "summary": "",
+      "score": 162.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+          "title": "The CIA’s covert playbook in Cuba: An “AMTRUNK” precedent"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "summary": "",
+      "score": 160.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+          "title": "Exploring CPU Caches"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A rare look inside the shuttered San Francisco Centre mall",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+      "summary": "",
+      "score": 158.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+          "title": "A rare look inside the shuttered San Francisco Centre mall"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+      "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+      "summary": "",
+      "score": 157.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+          "title": "The future of electronics is European: A sovereign factory in Hamburg [video]"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "url": "https://yacht-simulator.up.railway.app",
+      "summary": "",
+      "score": 157.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://yacht-simulator.up.railway.app",
+          "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Federal law enforcement is trying to unmask anonymous online critics of ICE",
+      "url": "https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
+      "summary": "",
+      "score": 155.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
+          "title": "Federal law enforcement is trying to unmask anonymous online critics of ICE"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "File descriptors with strings attached",
+      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+      "summary": "",
+      "score": 154.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+          "title": "File descriptors with strings attached"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Progress in the slow removal of high memory",
+      "url": "https://lwn.net/Articles/1111617/",
+      "summary": "",
+      "score": 152.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://lwn.net/Articles/1111617/",
+          "title": "Progress in the slow removal of high memory"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
+      "url": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
+      "summary": "",
+      "score": 150.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
+          "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "summary": "",
+      "score": 149.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+          "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "summary": "",
+      "score": 145.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+          "title": "rm -rf /usr (2011)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "US Strikes Cuba",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+      "summary": "",
+      "score": 145.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "title": "US Strikes Cuba"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AI will go down as the worst invention by humankind",
+      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+      "summary": "",
+      "score": 144.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+          "title": "AI will go down as the worst invention by humankind"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "summary": "",
+      "score": 139.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+          "title": "Gratitude in the Time of Private Equity"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Why Did the US Strike Cuba Now? The stated rationale doesn't make sense",
+      "url": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/",
+      "summary": "",
+      "score": 137.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/",
+          "title": "Why Did the US Strike Cuba Now? The stated rationale doesn't make sense"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Hollywood Might Be Doomed",
+      "url": "https://moritz.so/thoughts/hollywood-might-be-doomed/",
+      "summary": "",
+      "score": 135.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://moritz.so/thoughts/hollywood-might-be-doomed/",
+          "title": "Hollywood Might Be Doomed"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261229/p1#a261229p1",
+      "summary": "\n Douglas Belkin / Wall Street Journal:\nA look at Ohio State's bet on an &ldquo;AI first&rdquo; curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more&nbsp; &mdash;&nbsp; Universities say they need to embrace artificial intelligence to stay relevant.&nbsp; But students and faculty &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261229/p1#a261229p1",
+          "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
+      "url": "https://www.techmeme.com/261228/p24#a261228p24",
+      "summary": "\n Kane Wu / Reuters:\nRobbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A&nbsp; &mdash;&nbsp; Chinese AI company RobbyAnt, founded by fintech Ant Group, said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p24#a261228p24",
+          "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+      "url": "https://www.techmeme.com/261228/p23#a261228p23",
+      "summary": "\n Claude Support:\nAnthropic removes a Claude Desktop &ldquo;fraud prevention&rdquo; test that profiled devices on &lt;10% of personal accounts, says its iOS and Android apps had a similar test&nbsp; &mdash;&nbsp; We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p23#a261228p23",
+          "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
+      "url": "https://www.techmeme.com/261228/p22#a261228p22",
+      "summary": "\n Financial Times:\nRein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes&nbsp; &mdash;&nbsp; Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p22#a261228p22",
+          "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
+      "url": "https://www.techmeme.com/261228/p21#a261228p21",
+      "summary": "\n Lava:\nAn attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates&nbsp; &mdash;&nbsp; Lava uncovered the exploitation of a critical zero-day vulnerability in Ansible's official registry, putting organizations worldwide &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p21#a261228p21",
+          "title": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+      "url": "https://www.techmeme.com/261228/p20#a261228p20",
+      "summary": "\n Zac Hall / 9to5Mac:\nOpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode&nbsp; &mdash;&nbsp; OpenAI has added live iPhone and iPad app previews to Codex Cloud.&nbsp; You can now describe an app in ChatGPT on your iPhone &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p20#a261228p20",
+          "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico)",
+      "url": "https://www.techmeme.com/261228/p19#a261228p19",
+      "summary": "\n Politico:\nDefense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress&nbsp; &mdash;&nbsp; Silicon Valley-backed defense tech companies expected to cash out under the Trump administration.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p19#a261228p19",
+          "title": "Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)",
+      "url": "https://www.techmeme.com/261228/p18#a261228p18",
+      "summary": "\n Jennifer Pattison Tuohy / The Verge:\nAmazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey&nbsp; &mdash;&nbsp; Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. &hellip; But its sheer size and high cost will be a deal-breaker for many.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p18#a261228p18",
+          "title": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)",
+      "url": "https://www.techmeme.com/261228/p17#a261228p17",
+      "summary": "\n Reuters:\nThe US removes CXMT from the Pentagon's &ldquo;Chinese military companies&rdquo; list, citing an August appeals court ruling, after CXMT sued earlier this year&nbsp; &mdash;&nbsp; The US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China's military &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p17#a261228p17",
+          "title": "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics (Brian Spegele/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261228/p16#a261228p16",
+      "summary": "\n Brian Spegele / Wall Street Journal:\nChina is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics&nbsp; &mdash;&nbsp; The country is harnessing its expertise as it experiments with robots across a range of applications",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p16#a261228p16",
+          "title": "China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics (Brian Spegele/Wall Street Journal)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+      "url": "https://www.techmeme.com/261228/p15#a261228p15",
+      "summary": "\n Zvi Mowshowitz / Don't Worry About the Vase:\nClaude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls &ldquo;a serious alignment issue&rdquo;&nbsp; &mdash;&nbsp; I am a fan of both Opus 5.6 and Astra 6.3.&nbsp; They are excellent models.&nbsp; If you are not pushing what capabilities can do, it is hard to go wrong with either.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p15#a261228p15",
+          "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)",
+      "url": "https://www.techmeme.com/261228/p14#a261228p14",
+      "summary": "\n Financial Times:\nInvestors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips&nbsp; &mdash;&nbsp; ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valuation, its investors say&nbsp; &mdash;&nbsp; NEW",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p14#a261228p14",
+          "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs (Financial Times)",
+      "url": "https://www.techmeme.com/261228/p13#a261228p13",
+      "summary": "\n Financial Times:\nInside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs&nbsp; &mdash;&nbsp; Dmytro's first victim was an older woman with a soft voice.&nbsp; &mdash;&nbsp; She was disabled, living on a pension of about &euro;600 &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p13#a261228p13",
+          "title": "Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs (Financial Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
+      "url": "https://www.techmeme.com/261228/p12#a261228p12",
+      "summary": "\n Elisabeth Rosenthal / Washington Post:\nA look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor&nbsp; &mdash;&nbsp; One patient owed over $700 after her appointment bill included a test she never took.&nbsp; &mdash;&nbsp; In February, Camila Francolin went &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p12#a261228p12",
+          "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)",
+      "url": "https://www.techmeme.com/261228/p11#a261228p11",
+      "summary": "\n Geoff Weiss / Business Insider:\nSource: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex&nbsp; &mdash;&nbsp; Nvidia is restructuring an engineering group responsible for testing chips, according to a person familiar with the changes.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261228/p11#a261228p11",
+          "title": "Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "title": "Can a word-guessing game keep AI under control?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "url": "https://huggingface.co/papers/2612.42213",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.42213",
+          "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "url": "https://huggingface.co/papers/2612.41976",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41976",
+          "title": "Real-Time Computer Use Agents with Asymmetric Self-Play"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "url": "https://huggingface.co/papers/2612.27445",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.27445",
+          "title": "Improving Generalist Policies via Contrastive Flow at Test-Time"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "url": "https://huggingface.co/papers/2612.41890",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.41890",
+          "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "url": "https://huggingface.co/papers/2612.42483",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.42483",
+          "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Code2World2Action: Code-Guided World Action Models",
+      "url": "https://huggingface.co/papers/2612.42338",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.42338",
+          "title": "Code2World2Action: Code-Guided World Action Models"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "url": "https://huggingface.co/papers/2612.44721",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.44721",
+          "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "url": "https://huggingface.co/papers/2612.44397",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.44397",
+          "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+      "url": "https://huggingface.co/papers/2612.44071",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.44071",
+          "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "url": "https://huggingface.co/papers/2612.38874",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.38874",
+          "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "title": "I’m ready to hand my inbox over to AI"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "title": "The year AI broke our faith in the written world"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "title": "The Pixel Tag is almost the best Android tracker around"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "title": "The AI race to where?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Year in a word: Hyperscaler",
+      "url": "https://www.ft.com/content/39c523f4-5ba6-4e07-bb97-d0bd411aa628",
+      "summary": "Markets are hyperventilating about data centre spending plans",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/39c523f4-5ba6-4e07-bb97-d0bd411aa628",
+          "title": "Year in a word: Hyperscaler"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Cutting the digital cord in 2027",
+      "url": "https://www.ft.com/content/c5abe597-b1d3-4995-904a-f801b75dfbed?syn-25a6b1a6=1",
+      "summary": "One person on social media jokingly compared daily emails about compromised personal data to an Advent calendar",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/c5abe597-b1d3-4995-904a-f801b75dfbed?syn-25a6b1a6=1",
+          "title": "Cutting the digital cord in 2027"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Cuban drones that the US claimed were a threat",
+      "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+      "summary": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+          "title": "The Cuban drones that the US claimed were a threat"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "‘Metropolis’ now: lessons from a movie classic",
+      "url": "https://www.ft.com/content/87f2a832-e92c-4e40-ab38-6d84aadf0652?syn-25a6b1a6=1",
+      "summary": "One hundred years on, Fritz Lang’s film can help us handle today’s age of the machines",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/87f2a832-e92c-4e40-ab38-6d84aadf0652?syn-25a6b1a6=1",
+          "title": "‘Metropolis’ now: lessons from a movie classic"
+        }
+      ],
+      "duplicate_count": 1
+    }
+  ]
+}

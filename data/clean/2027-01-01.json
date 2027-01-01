@@ -1,0 +1,1483 @@
+{
+  "date": "2027-01-01",
+  "method": "tfidf-fallback",
+  "threshold": 0.52,
+  "raw_count": 106,
+  "clusters": [
+    {
+      "headline": "physicsdolphin/nv-uefi-unlocker — GitHub Trending",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "summary": "单日新增 1,774 stars",
+      "score": 1854.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+          "title": "physicsdolphin/nv-uefi-unlocker — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "mattpocock/skills — GitHub Trending",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "单日新增 1,489 stars",
+      "score": 1569.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/mattpocock/skills",
+          "title": "mattpocock/skills — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902</a><p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332</a>",
+      "score": 1474.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "0x0funky/agent-sprite-forge — GitHub Trending",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "单日新增 1,260 stars",
+      "score": 1340.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "title": "0x0funky/agent-sprite-forge — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "firecrawl/firecrawl — GitHub Trending",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "单日新增 1,189 stars",
+      "score": 1269.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "title": "firecrawl/firecrawl — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "opendatalab/MinerU — GitHub Trending",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "单日新增 968 stars",
+      "score": 1048.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/opendatalab/MinerU",
+          "title": "opendatalab/MinerU — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "summary": "",
+      "score": 1022.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://spacexsi.com/news/grok-5",
+          "title": "Grok 5"
+        },
+        {
+          "name": "hn",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "title": "Grok 5 and River-1-Base"
+        }
+      ],
+      "duplicate_count": 2
+    },
+    {
+      "headline": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><a href=\"https:&#x2F;&#x2F;www.tomshardware.com&#x2F;tech-industry&#x2F;cyber-security&#x2F;claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers\" rel",
+      "score": 956.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "title": "Claude Sift Beacon Evidence"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254</a>",
+      "score": 895.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://river.ai/river-1-base",
+          "title": "River-1-Base: 2.66T-parameter open-weight model"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Most frontier labs are tracking you, and you cannot stop them",
+      "url": "https://awfulaitools.com/blog",
+      "summary": "",
+      "score": 543.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://awfulaitools.com/blog",
+          "title": "Most frontier labs are tracking you, and you cannot stop them"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "summary": "",
+      "score": 514.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+          "title": "US enacts first law banning prediction market contracts tied to war, terrorism"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "summary": "",
+      "score": 475.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://twitter.com/thdxr/status/2138493207973376212",
+          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "bytedance/deer-flow — GitHub Trending",
+      "url": "https://github.com/bytedance/deer-flow",
+      "summary": "单日新增 376 stars",
+      "score": 456.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/bytedance/deer-flow",
+          "title": "bytedance/deer-flow — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "summary": "",
+      "score": 445.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://thelastshelf.org/",
+          "title": "The Last Shelf – A Project to Decentralize Anna's Archive"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "summary": "",
+      "score": 427.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+          "title": "Performance Prompts"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "summary": "",
+      "score": 407.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+          "title": "Every new Democrat in the House has campaign money from people at Anthropic"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "What do people do all day?",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "summary": "",
+      "score": 406.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+          "title": "What do people do all day?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "shinyobjectz/raea — GitHub Trending",
+      "url": "https://github.com/shinyobjectz/raea",
+      "summary": "单日新增 318 stars",
+      "score": 398.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/shinyobjectz/raea",
+          "title": "shinyobjectz/raea — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "summary": "",
+      "score": 354.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+          "title": "\"Good Enough\" Local Inference on Mac"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "summary": "",
+      "score": 347.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "summary": "",
+      "score": 300.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+          "title": "I just stole $960 from the lemmy.1095.me spambots"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "OpenBMB/MiniCPM-o — GitHub Trending",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "summary": "单日新增 213 stars",
+      "score": 293.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "title": "OpenBMB/MiniCPM-o — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "KeygraphHQ/shannon — GitHub Trending",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "summary": "单日新增 207 stars",
+      "score": 287.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "title": "KeygraphHQ/shannon — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "summary": "",
+      "score": 274.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "summary": "",
+      "score": 274.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://lwn.net/Articles/1117144/",
+          "title": "Niri 26.12 Released"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "summary": "",
+      "score": 260.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://ghuntley.com/quine/",
+          "title": "9,502 programming languages in one self-reproducing loop"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "summary": "",
+      "score": 252.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "title": "AI isn't out of control. Its CEOs are"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Nimony 6.0.0 – The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "summary": "",
+      "score": 251.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://nimony.org/version_6_0_0.html",
+          "title": "Nimony 6.0.0 – The final evolution of Nim"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "No One Knows What's Coming",
+      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+      "summary": "",
+      "score": 250.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+          "title": "No One Knows What's Coming"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "summary": "",
+      "score": 249.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://dr-knz.net/ha/",
+          "title": "Home Assistant, beyond the light switch"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "summary": "The list is at <a href=\"https:&#x2F;&#x2F;historyproblems.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;historyproblems.com&#x2F;</a>",
+      "score": 244.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://historyproblems.com/about",
+          "title": "Open Problems in History"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "url": "https://packages.ubuntu.com/",
+      "summary": "",
+      "score": 233.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://packages.ubuntu.com/",
+          "title": "Packages.ubuntu.com certificate expired on 12/30/2026"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Kimi 3.2 Flash (332B)",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "summary": "",
+      "score": 232.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+          "title": "Kimi 3.2 Flash (332B)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "soxoj/maigret — GitHub Trending",
+      "url": "https://github.com/soxoj/maigret",
+      "summary": "单日新增 152 stars",
+      "score": 232.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/soxoj/maigret",
+          "title": "soxoj/maigret — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Fil-C Forks",
+      "url": "https://fil-c.org/forks",
+      "summary": "",
+      "score": 216.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://fil-c.org/forks",
+          "title": "Fil-C Forks"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "summary": "",
+      "score": 213.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+          "title": "Unrequested \"safety\" changes by Claude"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Maybe We're All a Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "summary": "",
+      "score": 202.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://leejo.github.io/2026/12/31/liability/",
+          "title": "Maybe We're All a Bit Liable?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Goodbye EC-256",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "summary": "",
+      "score": 201.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+          "title": "Goodbye EC-256"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Tell HN: Today I have some hope about programming",
+      "url": "https://news.ycombinator.com/item?id=51142125",
+      "summary": "today i got rid of chatgpt after having gotten rid of claude a while back. i can&#x27;t deal with the creeping lies and sneakiness. it wasn&#x27;t a hard decision.<p>i went into some of my code to see for myself a bunch of complicated mechanisms that haven&#x27;t been working well. it&#x27;s so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous.<p>and i started cleaning up a bit of it myself with my human fingers and it felt really good.\nso i have some hope about it. i t",
+      "score": 200.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://news.ycombinator.com/item?id=51142125",
+          "title": "Tell HN: Today I have some hope about programming"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "summary": "",
+      "score": 193.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://orlp.net/blog/anchorsort/",
+          "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "summary": "",
+      "score": 192.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+          "title": "Please Do Not Install Code Generated by LLMs into GNU Packages"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "summary": "",
+      "score": 188.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+          "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;Tesla&#x2F;status&#x2F;2138675713834365309\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;Tesla&#x2F;status&#x2F;2138675713834365309</a>",
+      "score": 188.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+          "title": "Optimus Gen 3 plays soccer [video]"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Chat titles and location data erroneously shared with fraud prevention provider",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "summary": "Related ongoing thread:<p><i>Claude Sift Beacon Evidence</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51134890\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51134890</a>",
+      "score": 184.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "title": "Chat titles and location data erroneously shared with fraud prevention provider"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+      "summary": "",
+      "score": 183.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+          "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "summary": "",
+      "score": 178.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+          "title": "Keeping SSH keys off my laptop"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The $25B Eigenvector (2006) [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "summary": "",
+      "score": 178.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+          "title": "The $25B Eigenvector (2006) [pdf]"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Humans will walk on the moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "summary": "",
+      "score": 175.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+          "title": "Humans will walk on the moon again before HS2 is finished"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "summary": "",
+      "score": 175.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.henrikkarlsson.xyz/p/boredom",
+          "title": "Bliss lies on the other side of boredom"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "summary": "",
+      "score": 167.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+          "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "summary": "",
+      "score": 164.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+          "title": "Squid reveal a different evolutionary route to complex nervous systems"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Google Glasses",
+      "url": "https://glasses.google/",
+      "summary": "",
+      "score": 163.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://glasses.google/",
+          "title": "Google Glasses"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "summary": "",
+      "score": 159.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+          "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "US National Debt Reaches $40.86T",
+      "url": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
+      "summary": "",
+      "score": 159.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
+          "title": "US National Debt Reaches $40.86T"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future.<p>As I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m com",
+      "score": 159.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+          "title": "Microsoft's AI Chief: 15 predictions for 2027"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "summary": "",
+      "score": 155.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+          "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "url": "https://pathguided.com/reports/workhorses",
+      "summary": "",
+      "score": 151.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://pathguided.com/reports/workhorses",
+          "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "summary": "",
+      "score": 142.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+          "title": "The Joy of Kintsugi"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "summary": "",
+      "score": 141.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+          "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Plaud – Cybersecurity Incident",
+      "url": "https://security.plaud.ai/notice",
+      "summary": "",
+      "score": 136.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://security.plaud.ai/notice",
+          "title": "Plaud – Cybersecurity Incident"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "summary": "",
+      "score": 133.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://alexalejandre.com/interviews/doug-moen/",
+          "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "FreeBSD Is Ready for 2038",
+      "url": "https://vivianvoss.net/blog/freebsd-2038",
+      "summary": "",
+      "score": 133.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://vivianvoss.net/blog/freebsd-2038",
+          "title": "FreeBSD Is Ready for 2038"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Firecracker for macOS",
+      "url": "https://github.com/exoharness/firecracker-macos",
+      "summary": "",
+      "score": 131.0,
+      "sources": [
+        {
+          "name": "hn",
+          "url": "https://github.com/exoharness/firecracker-macos",
+          "title": "Firecracker for macOS"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "hatchet-dev/hatchet — GitHub Trending",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "summary": "单日新增 35 stars",
+      "score": 115.0,
+      "sources": [
+        {
+          "name": "github_trending",
+          "url": "https://github.com/hatchet-dev/hatchet",
+          "title": "hatchet-dev/hatchet — GitHub Trending"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+      "url": "https://www.techmeme.com/270101/p4#a270101p4",
+      "summary": "\n Cade Metz / New York Times:\nMany longtime skeptics now say AI can create new ideas, like &ldquo;tensor geometry&rdquo;, which OpenAI's agents used to solve the Riemann hypothesis and other problems&nbsp; &mdash;&nbsp; - - 1.2k&nbsp; &mdash;&nbsp; This fall, researchers inside OpenAI changed the way they explored some of the biggest questions in math and computer science.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/270101/p4#a270101p4",
+          "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+      "url": "https://www.techmeme.com/270101/p3#a270101p3",
+      "summary": "\n Collin Binkley / Associated Press:\nTrump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years&nbsp; &mdash;&nbsp; President Donald Trump has signed a bill that will ban Chinese vehicles from the United States for at least 15 years &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/270101/p3#a270101p3",
+          "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong)",
+      "url": "https://www.techmeme.com/270101/p2#a270101p2",
+      "summary": "\n Ziqian Zhong / LessWrong:\nAnalysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none&nbsp; &mdash;&nbsp; In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/270101/p2#a270101p2",
+          "title": "Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law)",
+      "url": "https://www.techmeme.com/270101/p1#a270101p1",
+      "summary": "\n Ryan Autullo / Bloomberg Law:\nMeta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January&nbsp; &mdash;&nbsp; Meta Platforms Inc. has agreed to pay the state of Texas $150 million to resolve claims over the Cambridge Analytica privacy scandal &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/270101/p1#a270101p1",
+          "title": "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+      "url": "https://www.techmeme.com/261231/p27#a261231p27",
+      "summary": " @anthropicai:\nAnthropic's Rahul Patil apologizes for &ldquo;two privacy incidents&rdquo; and lists privacy measures, including audits of vendors and Anthropic's data collection practices&nbsp; &mdash;&nbsp; Hi, I am Rahul Patil and I lead engineering here at Anthropic. I've been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It's been a tough process, and we've found some mistakes. I feel those deeply as the head of engi...",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p27#a261231p27",
+          "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)",
+      "url": "https://www.techmeme.com/261231/p26#a261231p26",
+      "summary": "\n Symbolic Software:\nAnalysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat&nbsp; &mdash;&nbsp; We reverse engineered WhatsApp for Mac (27.1.19) and found that it can compile a detailed history of your relationship with another person without reading a single message.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p26#a261231p26",
+          "title": "Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+      "url": "https://www.techmeme.com/261231/p25#a261231p25",
+      "summary": "\n Ashley Gold / Semafor:\nDNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety&nbsp; &mdash;&nbsp; OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor their AI safety as part &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p25#a261231p25",
+          "title": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p24#a261231p24",
+      "summary": "\n Bloomberg:\nHow Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit&nbsp; &mdash;&nbsp; Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p24#a261231p24",
+          "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
+      "url": "https://www.techmeme.com/261231/p23#a261231p23",
+      "summary": "\n John Koetsier / Forbes:\nTesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation&nbsp; &mdash;&nbsp; Tesla finally showed the world Optimus Gen 3 today, and the first thing its new humanoid robot did was play soccer.&nbsp; &mdash;&nbsp; Against another Optimus.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p23#a261231p23",
+          "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+      "url": "https://www.techmeme.com/261231/p22#a261231p22",
+      "summary": "\n Artificial Analysis:\nArtificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon&nbsp; &mdash;&nbsp; Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p22#a261231p22",
+          "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+      "url": "https://www.techmeme.com/261231/p21#a261231p21",
+      "summary": "\n Zac Hall / 9to5Mac:\nGrok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta&nbsp; &mdash;&nbsp; SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.&nbsp; The company says its new AI model delivers the first reply in Grok Bot about 60% faster.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p21#a261231p21",
+          "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+      "url": "https://www.techmeme.com/261231/p20#a261231p20",
+      "summary": "\n SpaceX Super Intelligence:\nSpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks&nbsp; &mdash;&nbsp; We're launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p20#a261231p20",
+          "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p19#a261231p19",
+      "summary": "\n Summer Maxwell / Bloomberg:\nThe FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November&nbsp; &mdash;&nbsp; The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p19#a261231p19",
+          "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+      "url": "https://www.techmeme.com/261231/p18#a261231p18",
+      "summary": " Jyoti Mann / The Information:\nSources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are &ldquo;stupid or replaceable&rdquo; and he will be &ldquo;more thoughtful&rdquo; in the future&nbsp; &mdash;&nbsp; Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are &hellip; ",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p18#a261231p18",
+          "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261231/p17#a261231p17",
+      "summary": "\n Andrew Tangel / Wall Street Journal:\nThe US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September&nbsp; &mdash;&nbsp; Agreement allows U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool",
+      "score": 100.0,
+      "sources": [
+        {
+          "name": "techmeme",
+          "url": "https://www.techmeme.com/261231/p17#a261231p17",
+          "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "title": "AI is coming up with math that even experts find strange"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "techcrunch_ai",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "这年头具身大模型的就业面，属实有点广了啊…",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "summary": "模型能力用于新的行业作业任务",
+      "score": 90.0,
+      "sources": [
+        {
+          "name": "qbitai",
+          "url": "https://www.qbitai.com/2026/12/520408.html",
+          "title": "这年头具身大模型的就业面，属实有点广了啊…"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.51192",
+          "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.47935",
+          "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.44359",
+          "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.49296",
+          "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.48314",
+          "title": "Compiling Omni-Modality via Unified Programmatic Representation"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "In Search of Lost Consistency in Dataset Distillation",
+      "url": "https://huggingface.co/papers/2612.43762",
+      "summary": "Hugging Face Daily Papers",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "hf_papers",
+          "url": "https://huggingface.co/papers/2612.43762",
+          "title": "In Search of Lost Consistency in Dataset Distillation"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+          "title": "What made California storms bad enough to postpone the Rose Parade"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "2026: a year in art on The Verge",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+          "title": "2026: a year in art on The Verge"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "title": "2026’s biggest power play"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand [&#8230;]",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "theverge",
+          "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+          "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "This is the year to celebrate our humanity",
+      "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+      "summary": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+          "title": "This is the year to celebrate our humanity"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+      "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+      "summary": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+          "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Robotaxis to arrive in London in 2027",
+      "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+      "summary": "Long-awaited Transport for London guidance will pave the way for commercial driverless services early in the new year",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+          "title": "Robotaxis to arrive in London in 2027"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+      "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+      "summary": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+          "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+      "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+      "summary": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+          "title": "Switzerland’s surplus bankers: unemployment in sector hits record high"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "UN tax chief pushes for global deal on digital services",
+      "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
+      "summary": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
+          "title": "UN tax chief pushes for global deal on digital services"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The world in business for 2027",
+      "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
+      "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
+          "title": "The world in business for 2027"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Can AI defence hotshot Helsing keep up its impressive altitude?",
+      "url": "https://www.ft.com/content/348db46b-bfc7-4cfd-bcd9-645ad410cf29?syn-25a6b1a6=1",
+      "summary": "The European ‘neo prime’ looks expensive for a defence company, even for a maker of intelligent hardware",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/348db46b-bfc7-4cfd-bcd9-645ad410cf29?syn-25a6b1a6=1",
+          "title": "Can AI defence hotshot Helsing keep up its impressive altitude?"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Pay for top cyber security chiefs surges 50% as AI threats mount",
+      "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1",
+      "summary": "Salaries stretch into millions of dollars as demand soars for protection against attacks",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1",
+          "title": "Pay for top cyber security chiefs surges 50% as AI threats mount"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Why China is worried about AI’s encryption threat",
+      "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+      "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+          "title": "Why China is worried about AI’s encryption threat"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Law firm fired lawyer accused of targeting US diplomats for China",
+      "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
+      "summary": "WilmerHale says it is co-operating with an official investigation",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
+          "title": "Law firm fired lawyer accused of targeting US diplomats for China"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+      "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+      "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+          "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal"
+        }
+      ],
+      "duplicate_count": 1
+    },
+    {
+      "headline": "The AI Shift: Our predictions for impact on jobs and work in 2027",
+      "url": "https://www.ft.com/content/aacdf003-92ee-4454-9690-84b275501411?syn-25a6b1a6=1",
+      "summary": "And how our 2026 bets did",
+      "score": 80.0,
+      "sources": [
+        {
+          "name": "ft_tech",
+          "url": "https://www.ft.com/content/aacdf003-92ee-4454-9690-84b275501411?syn-25a6b1a6=1",
+          "title": "The AI Shift: Our predictions for impact on jobs and work in 2027"
+        }
+      ],
+      "duplicate_count": 1
+    }
+  ]
+}
